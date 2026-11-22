@@ -1,22 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 12,
-  "versionName": "1.4.6",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.4.6-425867.apk",
-  "sha256": "425867a23929c002d0ff84666efb2d7796ef23a92ab3f7db14047d8abfc9326a",
-  "size": 3679603,
+  "versionCode": 14,
+  "versionName": "1.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.1-5b1529.apk",
+  "sha256": "5b1529ba350d13afe70c5926ab25c4cde961a474d822def42a300c53c9b8346a",
+  "size": 3984352,
   "minSdk": 29,
-  "publishedAt": "2026-11-20",
+  "publishedAt": "2026-11-22",
   "notes": {
     "zh": [
-      "页面多选、筛选、压缩强度和预设的状态切换更平滑。",
-      "首页压缩插画加入轻微呼吸动效；图片预览与结果查看器淡入缩放。",
-      "保留 1.4.5 的独立压缩与 1.4.4 的 PDF 压缩。"
+      "融合「渡口」：底部新增「电脑」标签，同一 Wi-Fi 下发现电脑并访问文件。",
+      "电脑页支持筛选、整行保存、全部保存、真实进度与已保存状态。",
+      "只在电脑页轮询，离开页面即停止；手动地址过滤与端口省略。",
+      "保留 PDF、图片、压缩、作品、设置与更新。"
     ],
     "es": [
-      "Transiciones más suaves en selección de páginas, filtros, compresión y presets.",
-      "La ilustración de compresión respira; previsualización y visor aparecen con fundido y escala.",
-      "Se mantienen la compresión de 1.4.5 y el PDF compacto de 1.4.4."
+      "Se integra «Dukou»: nueva pestaña «PC» para descubrir el ordenador y acceder a sus archivos en la misma Wi-Fi.",
+      "La página PC incluye filtros, guardado por fila, guardar todo, progreso real y estado guardado.",
+      "Solo consulta mientras está en la página PC; direcciones manuales filtradas y puerto opcional.",
+      "Se mantienen PDF, imágenes, compresión, trabajos, ajustes y actualizaciones."
     ]
   }
 }
