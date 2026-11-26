@@ -1,24 +1,22 @@
 {
   "schema": 1,
-  "versionCode": 16,
-  "versionName": "1.5.3",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.3-73a9ea.apk",
-  "sha256": "73a9ea5a8606ea145f9b1848f044607e73f50a91f4e08e520db3b17576eeb3fd",
-  "size": 4075353,
+  "versionCode": 17,
+  "versionName": "1.5.4",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.4-1f1734.apk",
+  "sha256": "1f1734bdb8f9332fff75a5aaf1548cd5517538d06046b37c7aab102ed4232a69",
+  "size": 4096201,
   "minSdk": 29,
   "publishedAt": "2026-11-26",
   "notes": {
     "zh": [
-      "电脑页默认只看最新有用输出：PDF、照片、文档和安装包。",
-      "过滤 Markdown、渲染图、裁切图、构建产物和归档目录。",
-      "点文件先打开详情卡，确认后才保存，不再一点就下载。",
-      "新增安装包筛选；最新 APK 出现在最新输出。"
+      "「全部保存」先确认，避免误触批量下载。",
+      "单个文件先打开详情卡，只有点「保存到手机」才会传输。",
+      "最新有用输出、安装包筛选和默认回到最新页保持。"
     ],
     "es": [
-      "La página PC muestra solo lo útil: PDF, fotos, documentos e instaladores.",
-      "Se filtran Markdown, renders, recortes, artefactos y archivos.",
-      "Tocar un archivo abre una ficha; se descarga al confirmar.",
-      "Nuevo filtro de instaladores; el APK reciente aparece arriba."
+      "«Guardar todo» pide confirmación antes de bajar en lote.",
+      "Cada archivo abre su ficha y solo se transfiere al confirmar.",
+      "Se mantienen las últimas salidas, el filtro de APK y la vuelta a lo reciente."
     ]
   }
 }
