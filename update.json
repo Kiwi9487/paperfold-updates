@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 14,
-  "versionName": "1.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.1-5b1529.apk",
-  "sha256": "5b1529ba350d13afe70c5926ab25c4cde961a474d822def42a300c53c9b8346a",
-  "size": 3984352,
+  "versionCode": 15,
+  "versionName": "1.5.2",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.2-3d90e9.apk",
+  "sha256": "3d90e90084e7fa70c92d04503ced748fc26bedacc90136311d3094812e9bad2f",
+  "size": 4053299,
   "minSdk": 29,
-  "publishedAt": "2026-11-22",
+  "publishedAt": "2026-11-26",
   "notes": {
     "zh": [
-      "融合「渡口」：底部新增「电脑」标签，同一 Wi-Fi 下发现电脑并访问文件。",
-      "电脑页支持筛选、整行保存、全部保存、真实进度与已保存状态。",
-      "只在电脑页轮询，离开页面即停止；手动地址过滤与端口省略。",
-      "保留 PDF、图片、压缩、作品、设置与更新。"
+      "电脑页补齐文件夹浏览：工作区、子文件夹、返回与刷新。",
+      "新增手机→电脑上传、电脑文件搜索、保存后点开打开。",
+      "底部标签栏下移，更贴近系统手势条。",
+      "修正电脑页乱码、手动地址和配对流程。"
     ],
     "es": [
-      "Se integra «Dukou»: nueva pestaña «PC» para descubrir el ordenador y acceder a sus archivos en la misma Wi-Fi.",
-      "La página PC incluye filtros, guardado por fila, guardar todo, progreso real y estado guardado.",
-      "Solo consulta mientras está en la página PC; direcciones manuales filtradas y puerto opcional.",
-      "Se mantienen PDF, imágenes, compresión, trabajos, ajustes y actualizaciones."
+      "La página PC permite explorar carpetas, subcarpetas, volver y actualizar.",
+      "Nuevo envío del móvil al PC, búsqueda y apertura del archivo guardado.",
+      "La barra inferior baja hacia el gesto del sistema.",
+      "Se corrigen textos, dirección manual y emparejamiento."
     ]
   }
 }
