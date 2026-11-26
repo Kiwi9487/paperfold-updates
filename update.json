@@ -1,22 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 17,
-  "versionName": "1.5.4",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.4-1f1734.apk",
-  "sha256": "1f1734bdb8f9332fff75a5aaf1548cd5517538d06046b37c7aab102ed4232a69",
-  "size": 4096201,
+  "versionCode": 18,
+  "versionName": "1.5.5",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.5-06deb1.apk",
+  "sha256": "06deb19ee42148bbc5d0fe13c61ae1a94e1be0a5a31cb3b70ebcab38bb7cc724",
+  "size": 4113765,
   "minSdk": 29,
   "publishedAt": "2026-11-26",
   "notes": {
     "zh": [
-      "「全部保存」先确认，避免误触批量下载。",
-      "单个文件先打开详情卡，只有点「保存到手机」才会传输。",
-      "最新有用输出、安装包筛选和默认回到最新页保持。"
+      "电脑页筛选改为两行，全部可见。",
+      "页签、筛选和面板切换加入平滑过渡。",
+      "文件夹显示路径面包屑；图片和安装包使用不同颜色。",
+      "修正文件信息分隔符。"
     ],
     "es": [
-      "«Guardar todo» pide confirmación antes de bajar en lote.",
-      "Cada archivo abre su ficha y solo se transfiere al confirmar.",
-      "Se mantienen las últimas salidas, el filtro de APK y la vuelta a lo reciente."
+      "Los filtros ocupan dos filas y ya no se cortan.",
+      "Transiciones suaves entre pestañas, filtros y paneles.",
+      "La carpeta muestra la ruta; fotos e instaladores usan colores propios.",
+      "Se corrigen los separadores."
     ]
   }
 }
