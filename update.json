@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 15,
-  "versionName": "1.5.2",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.2-3d90e9.apk",
-  "sha256": "3d90e90084e7fa70c92d04503ced748fc26bedacc90136311d3094812e9bad2f",
-  "size": 4053299,
+  "versionCode": 16,
+  "versionName": "1.5.3",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.3-73a9ea.apk",
+  "sha256": "73a9ea5a8606ea145f9b1848f044607e73f50a91f4e08e520db3b17576eeb3fd",
+  "size": 4075353,
   "minSdk": 29,
   "publishedAt": "2026-11-26",
   "notes": {
     "zh": [
-      "电脑页补齐文件夹浏览：工作区、子文件夹、返回与刷新。",
-      "新增手机→电脑上传、电脑文件搜索、保存后点开打开。",
-      "底部标签栏下移，更贴近系统手势条。",
-      "修正电脑页乱码、手动地址和配对流程。"
+      "电脑页默认只看最新有用输出：PDF、照片、文档和安装包。",
+      "过滤 Markdown、渲染图、裁切图、构建产物和归档目录。",
+      "点文件先打开详情卡，确认后才保存，不再一点就下载。",
+      "新增安装包筛选；最新 APK 出现在最新输出。"
     ],
     "es": [
-      "La página PC permite explorar carpetas, subcarpetas, volver y actualizar.",
-      "Nuevo envío del móvil al PC, búsqueda y apertura del archivo guardado.",
-      "La barra inferior baja hacia el gesto del sistema.",
-      "Se corrigen textos, dirección manual y emparejamiento."
+      "La página PC muestra solo lo útil: PDF, fotos, documentos e instaladores.",
+      "Se filtran Markdown, renders, recortes, artefactos y archivos.",
+      "Tocar un archivo abre una ficha; se descarga al confirmar.",
+      "Nuevo filtro de instaladores; el APK reciente aparece arriba."
     ]
   }
 }
