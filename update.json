@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 18,
-  "versionName": "1.5.5",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.5-06deb1.apk",
-  "sha256": "06deb19ee42148bbc5d0fe13c61ae1a94e1be0a5a31cb3b70ebcab38bb7cc724",
-  "size": 4113765,
+  "versionCode": 19,
+  "versionName": "1.5.6",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.6-737f61.apk",
+  "sha256": "737f61589d6e66e0cb692b5ffc6b8abb87f24ecb930374127727393b1fe676c1",
+  "size": 4115219,
   "minSdk": 29,
-  "publishedAt": "2026-11-26",
+  "publishedAt": "2026-11-30",
   "notes": {
     "zh": [
-      "电脑页筛选改为两行，全部可见。",
-      "页签、筛选和面板切换加入平滑过渡。",
-      "文件夹显示路径面包屑；图片和安装包使用不同颜色。",
-      "修正文件信息分隔符。"
+      "电脑页刷新改为状态按钮：刷新中/已刷新/失败，不再卡住或闪烁。",
+      "下拉刷新不再绘制独立图标，点文件不会闪过刷新。",
+      "自动刷新降为8秒，内容不变不重绘；进入电脑页立即静默同步。",
+      "筛选压缩到一行，底部渐变遮住半张卡片，详情卡路径单独一行。"
     ],
     "es": [
-      "Los filtros ocupan dos filas y ya no se cortan.",
-      "Transiciones suaves entre pestañas, filtros y paneles.",
-      "La carpeta muestra la ruta; fotos e instaladores usan colores propios.",
-      "Se corrigen los separadores."
+      "Refresco como botón de estado, sin iconos atascados ni parpadeos.",
+      "El gesto de tirar no dibuja icono aparte al abrir archivos.",
+      "Auto 8 s sin redibujar si nada cambió; sincroniza al entrar.",
+      "Filtros en una fila, degradado inferior y ruta en línea propia."
     ]
   }
 }
