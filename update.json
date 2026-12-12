@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 29,
-  "versionName": "1.6.9",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.9-9d6f00.apk",
-  "sha256": "9d6f00c732251a07064330204051b2079b742288875558c5a9d76f3b48628301",
-  "size": 4415283,
+  "versionCode": 30,
+  "versionName": "1.7.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.7.0-eba2d6.apk",
+  "sha256": "eba2d6d4665e0c42516b2f26109192c46cac9ba452c3d4428d81a5347264f30c",
+  "size": 4434769,
   "minSdk": 29,
-  "publishedAt": "2026-12-12",
+  "publishedAt": "2026-12-13",
   "notes": {
     "zh": [
-      "完整英式英语：主页、转换、作品、电脑、设置、更新、隐私与错误提示。",
-      "电脑页英语版同样完整：Hero、文件夹、搜索、配对、预览与离线状态。",
-      "新增 en-GB 资源，并为英语系统提供 values-en 回退。",
-      "英式拼写、日期与文案习惯；语言选择包含英语、西班牙语和中文。"
+      "电脑搜索重做为全屏手机搜索：自动聚焦、取消、清空、键盘搜索和 260ms 防抖。",
+      "搜索时隐藏底部标签栏，加入骨架屏、无结果提示、错误重试、匹配高亮和完整父路径。",
+      "输入区使用 IME inset，结果不会被软键盘压住；关闭时底栏延迟回归，避免动画交叉。",
+      "电脑页动效统一：数据点缓动淡入淡出、面板裁剪滑动、刷新状态交叉淡入、提示条展开收起。"
     ],
     "es": [
-      "Inglés británico completo: inicio, conversión, trabajos, PC, ajustes, actualizaciones, privacidad y errores.",
-      "La página PC también está completa en inglés: cabecera, carpetas, búsqueda, emparejamiento, vista previa y sin conexión.",
-      "Recursos en-GB y values-en como respaldo para sistemas en inglés.",
-      "Ortografía, fechas y textos británicos; el selector de idioma incluye inglés, español y chino."
+      "La búsqueda del PC es ahora una búsqueda móvil a pantalla completa: enfoque automático, Cancelar, borrar, acción de teclado y 260 ms de espera.",
+      "La barra inferior se oculta al buscar; esqueleto, sin resultados, reintento, coincidencias resaltadas y ruta completa.",
+      "El área de entrada respeta el teclado; al cerrar, la barra vuelve con retraso para no cruzar animaciones.",
+      "Movimiento del PC unificado: punto de datos suavizado, paneles deslizantes, estados de actualización y avisos plegables."
     ],
     "en": [
-      "Complete British English: home, conversion, works, PC, settings, updates, privacy and error messages.",
-      "The PC page is fully covered too: hero, folders, search, pairing, preview and offline states.",
-      "en-GB resources plus a values-en fallback for English system locales.",
-      "British spelling, dates and copy; the language picker now offers English, Spanish and Chinese."
+      "PC search is now a full-screen mobile search: auto-focus, Cancel, clear, keyboard Search and a 260 ms debounce.",
+      "The tab bar hides while searching; skeleton, empty state, retry, highlighted matches and full parent paths.",
+      "The input area respects the keyboard; on close the tab bar returns after the search layer has gone.",
+      "PC motion unified: eased data dot, clipped sliding panels, crossfaded refresh states and expanding notices."
     ]
   }
 }
