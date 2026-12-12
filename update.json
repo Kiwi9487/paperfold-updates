@@ -1,20 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 27,
-  "versionName": "1.6.7",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.7-65de3a.apk",
-  "sha256": "65de3a6dd86c4604ef232faf4353dceb363a9fc0a120556e55609812f50d1cd9",
-  "size": 4281427,
+  "versionCode": 28,
+  "versionName": "1.6.8",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.8-f018f8.apk",
+  "sha256": "f018f8a02a941879efc6d93d740af10eb3bbc0601ebebcbe556265f154efefdc",
+  "size": 4350592,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "P2 收尾：无障碍、文案资源化、32MB预览缓存、精确文档筛选、receiver收紧。",
-      "P1/P2 审计项已关闭。"
+      "电脑专页完整西班牙语化。",
+      "电脑页新 Hero：电脑/手机插画、数据点动画、状态呼吸点、搜索与上传集中。",
+      "磁贴、错误提示、预览文案全部资源化。",
+      "西班牙语文案润色与 HyperOS 品牌修正。"
     ],
     "es": [
-      "Cierre P2: accesibilidad, textos, caché 32 MB, filtro y receiver.",
-      "P1/P2 cerrados."
+      "Toda la página PC en español.",
+      "Nueva cabecera del PC con ilustración y animación sutil.",
+      "Baldosa, errores y vista previa también traducidos.",
+      "Textos y marca HyperOS corregidos."
     ]
   }
 }
