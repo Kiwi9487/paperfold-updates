@@ -2,18 +2,18 @@
   "schema": 1,
   "versionCode": 27,
   "versionName": "1.6.7",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.7-e59c0c.apk",
-  "sha256": "e59c0c5ae07789b0ca3f0823e6ae580feaf2fd6379980adde3ed0cdae72a1928",
-  "size": 4281420,
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.7-65de3a.apk",
+  "sha256": "65de3a6dd86c4604ef232faf4353dceb363a9fc0a120556e55609812f50d1cd9",
+  "size": 4281427,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "P2 收尾：小部件无障碍、品牌文案资源化、预览内存缓存、文档筛选、receiver 收紧。",
+      "P2 收尾：无障碍、文案资源化、32MB预览缓存、精确文档筛选、receiver收紧。",
       "P1/P2 审计项已关闭。"
     ],
     "es": [
-      "Cierre P2: accesibilidad, textos, caché de vista previa, filtro y receiver.",
+      "Cierre P2: accesibilidad, textos, caché 32 MB, filtro y receiver.",
       "P1/P2 cerrados."
     ]
   }
