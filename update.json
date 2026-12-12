@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "versionCode": 26,
-  "versionName": "1.6.6",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.6-ee0222.apk",
-  "sha256": "ee0222a51374d5317b54d2b0a4f3f327fccd25a48defc0133ec81826c82a4773",
-  "size": 4278036,
+  "versionCode": 27,
+  "versionName": "1.6.7",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.7-e59c0c.apk",
+  "sha256": "e59c0c5ae07789b0ca3f0823e6ae580feaf2fd6379980adde3ed0cdae72a1928",
+  "size": 4281420,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "P1 集中修复：旧4×2自适应、PDF分页内存/失败态、缓存上限、通用系统文案、单一文件名入口、快捷方式标签、磁贴轮询、pending清理。",
-      "图库顺序保持001/002/003。"
+      "P2 收尾：小部件无障碍、品牌文案资源化、预览内存缓存、文档筛选、receiver 收紧。",
+      "P1/P2 审计项已关闭。"
     ],
     "es": [
-      "Correcciones P1: widget adaptable, PDF, caché, marca genérica, nombre único, atajos, baldosa y pending.",
-      "Orden 001/002/003."
+      "Cierre P2: accesibilidad, textos, caché de vista previa, filtro y receiver.",
+      "P1/P2 cerrados."
     ]
   }
 }
