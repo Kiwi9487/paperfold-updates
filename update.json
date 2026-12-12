@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 19,
-  "versionName": "1.5.6",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.5.6-737f61.apk",
-  "sha256": "737f61589d6e66e0cb692b5ffc6b8abb87f24ecb930374127727393b1fe676c1",
-  "size": 4115219,
+  "versionCode": 20,
+  "versionName": "1.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.0-3a5991.apk",
+  "sha256": "3a5991083ab5b885b4681084b73d653b5728694368556cfff9823d3ba0d4a2f5",
+  "size": 4158182,
   "minSdk": 29,
-  "publishedAt": "2026-11-30",
+  "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "电脑页刷新改为状态按钮：刷新中/已刷新/失败，不再卡住或闪烁。",
-      "下拉刷新不再绘制独立图标，点文件不会闪过刷新。",
-      "自动刷新降为8秒，内容不变不重绘；进入电脑页立即静默同步。",
-      "筛选压缩到一行，底部渐变遮住半张卡片，详情卡路径单独一行。"
+      "电脑自动重连：电脑刚开机、服务晚启动，也会自动连上。",
+      "局域网发现增加网段扫描，UDP被拦或IP变了也能找到。",
+      "图片转PDF新增文件名栏和独立命名面板。",
+      "Xiaomi 14 Pro/HyperOS：120Hz、预测返回、快捷方式、控制中心磁贴。"
     ],
     "es": [
-      "Refresco como botón de estado, sin iconos atascados ni parpadeos.",
-      "El gesto de tirar no dibuja icono aparte al abrir archivos.",
-      "Auto 8 s sin redibujar si nada cambió; sincroniza al entrar.",
-      "Filtros en una fila, degradado inferior y ruta en línea propia."
+      "El PC se reconecta solo al arrancar.",
+      "Escaneo de red local si UDP falla o cambia la IP.",
+      "Fotos a PDF con barra y panel de nombre.",
+      "Xiaomi 14 Pro/HyperOS: 120 Hz, atrás predictivo, atajos y baldosa."
     ]
   }
 }
