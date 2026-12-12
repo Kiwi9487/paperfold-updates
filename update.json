@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 22,
-  "versionName": "1.6.2",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.2-5a8d60.apk",
-  "sha256": "5a8d606d170f6c3902ff88a05bc3258591a5a4154771eed3ebac119a4acd2509",
-  "size": 4199881,
+  "versionCode": 23,
+  "versionName": "1.6.3",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.3-e4046a.apk",
+  "sha256": "e4046a799b2eff7f73b9050c96fa4308694a831acefab1fc314602116eb22918",
+  "size": 4250381,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "长按图标快捷方式改为动态注册，HyperOS 立即显示；设置里可一键重新注册。",
-      "HyperOS 联动面板重做：设备、系统、120Hz、快捷方式状态和入口。",
-      "4×2 桌面快捷动作小部件重新设计，带图标，一键图片转 PDF / PDF 转图片 / 电脑文件。",
-      "电脑磁贴实时显示在线状态与电脑名；快捷方式换独立图标。"
+      "电脑文件详情新增图片/PDF预览。",
+      "图片支持全屏缩放，PDF支持全屏翻页。",
+      "预览有大小上限和缓存，保存按钮直接可见。",
+      "APK/文档等格式显示说明。"
     ],
     "es": [
-      "Atajos dinámicos inmediatos en HyperOS.",
-      "Panel HyperOS rediseñado.",
-      "Widget 4×2 con iconos y tres acciones.",
-      "Baldosa del PC con estado en vivo."
+      "Vista previa de imágenes y PDF en el PC.",
+      "Zoom a pantalla completa y páginas de PDF.",
+      "Límite y caché de vista previa; guardar visible.",
+      "Otros formatos muestran aviso."
     ]
   }
 }
