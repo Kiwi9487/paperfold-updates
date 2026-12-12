@@ -2,21 +2,21 @@
   "schema": 1,
   "versionCode": 22,
   "versionName": "1.6.2",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.2-8f8ce6.apk",
-  "sha256": "8f8ce66e0e18cb648e1fd28c178e045c8305516959fc1775c69a21ee51805b7e",
-  "size": 4198692,
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.2-a25c01.apk",
+  "sha256": "a25c01fb3c02b5bb769f433a201028ca6df06e9ec8551bb4f8a96a2bfb26f1d5",
+  "size": 4198778,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "长按图标快捷方式改为动态注册，HyperOS 立即显示，设置里可重新注册。",
+      "长按图标快捷方式改为动态注册，HyperOS 立即显示；设置里可重新注册。",
       "新增 HyperOS 联动面板：设备/系统、120Hz、快捷方式与磁贴状态。",
       "新增 4×2 桌面快捷动作小部件。",
       "快捷方式独立图标，可一键放到桌面。"
     ],
     "es": [
       "Atajos dinámicos inmediatos en HyperOS.",
-      "Panel HyperOS con equipo, 120 Hz y estado de atajos.",
+      "Panel HyperOS con equipo, 120 Hz y estado.",
       "Widget 4×2 de acciones.",
       "Iconos propios para cada atajo."
     ]
