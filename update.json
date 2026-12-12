@@ -2,23 +2,23 @@
   "schema": 1,
   "versionCode": 22,
   "versionName": "1.6.2",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.2-a25c01.apk",
-  "sha256": "a25c01fb3c02b5bb769f433a201028ca6df06e9ec8551bb4f8a96a2bfb26f1d5",
-  "size": 4198778,
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.2-5a8d60.apk",
+  "sha256": "5a8d606d170f6c3902ff88a05bc3258591a5a4154771eed3ebac119a4acd2509",
+  "size": 4199881,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "长按图标快捷方式改为动态注册，HyperOS 立即显示；设置里可重新注册。",
-      "新增 HyperOS 联动面板：设备/系统、120Hz、快捷方式与磁贴状态。",
-      "新增 4×2 桌面快捷动作小部件。",
-      "快捷方式独立图标，可一键放到桌面。"
+      "长按图标快捷方式改为动态注册，HyperOS 立即显示；设置里可一键重新注册。",
+      "HyperOS 联动面板重做：设备、系统、120Hz、快捷方式状态和入口。",
+      "4×2 桌面快捷动作小部件重新设计，带图标，一键图片转 PDF / PDF 转图片 / 电脑文件。",
+      "电脑磁贴实时显示在线状态与电脑名；快捷方式换独立图标。"
     ],
     "es": [
       "Atajos dinámicos inmediatos en HyperOS.",
-      "Panel HyperOS con equipo, 120 Hz y estado.",
-      "Widget 4×2 de acciones.",
-      "Iconos propios para cada atajo."
+      "Panel HyperOS rediseñado.",
+      "Widget 4×2 con iconos y tres acciones.",
+      "Baldosa del PC con estado en vivo."
     ]
   }
 }
