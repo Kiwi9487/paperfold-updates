@@ -1,24 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 28,
-  "versionName": "1.6.8",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.8-f018f8.apk",
-  "sha256": "f018f8a02a941879efc6d93d740af10eb3bbc0601ebebcbe556265f154efefdc",
-  "size": 4350592,
+  "versionCode": 29,
+  "versionName": "1.6.9",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.9-9d6f00.apk",
+  "sha256": "9d6f00c732251a07064330204051b2079b742288875558c5a9d76f3b48628301",
+  "size": 4415283,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "电脑专页完整西班牙语化。",
-      "电脑页新 Hero：电脑/手机插画、数据点动画、状态呼吸点、搜索与上传集中。",
-      "磁贴、错误提示、预览文案全部资源化。",
-      "西班牙语文案润色与 HyperOS 品牌修正。"
+      "完整英式英语：主页、转换、作品、电脑、设置、更新、隐私与错误提示。",
+      "电脑页英语版同样完整：Hero、文件夹、搜索、配对、预览与离线状态。",
+      "新增 en-GB 资源，并为英语系统提供 values-en 回退。",
+      "英式拼写、日期与文案习惯；语言选择包含英语、西班牙语和中文。"
     ],
     "es": [
-      "Toda la página PC en español.",
-      "Nueva cabecera del PC con ilustración y animación sutil.",
-      "Baldosa, errores y vista previa también traducidos.",
-      "Textos y marca HyperOS corregidos."
+      "Inglés británico completo: inicio, conversión, trabajos, PC, ajustes, actualizaciones, privacidad y errores.",
+      "La página PC también está completa en inglés: cabecera, carpetas, búsqueda, emparejamiento, vista previa y sin conexión.",
+      "Recursos en-GB y values-en como respaldo para sistemas en inglés.",
+      "Ortografía, fechas y textos británicos; el selector de idioma incluye inglés, español y chino."
+    ],
+    "en": [
+      "Complete British English: home, conversion, works, PC, settings, updates, privacy and error messages.",
+      "The PC page is fully covered too: hero, folders, search, pairing, preview and offline states.",
+      "en-GB resources plus a values-en fallback for English system locales.",
+      "British spelling, dates and copy; the language picker now offers English, Spanish and Chinese."
     ]
   }
 }
