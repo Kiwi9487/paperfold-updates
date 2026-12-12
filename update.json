@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 24,
-  "versionName": "1.6.4",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.4-31cdb0.apk",
-  "sha256": "31cdb02040ef533b3d32221e6e95126ed835f802c5d9d6de9913ce4b2d215f09",
-  "size": 4270827,
+  "versionCode": 25,
+  "versionName": "1.6.5",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.5-b730fe.apk",
+  "sha256": "b730fe44f9516fe0395f2247da44df8ed9e9e91f29596bd40d4fee13392738d7",
+  "size": 4272211,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "电脑图片/PDF预览分辨率提升，小字更清楚。",
-      "PDF全屏左右滑动翻页，双击放大。",
-      "小部件缩成2×2并填满内容，添加引导和Toast。",
-      "预览加载加入淡入和轻微缩放。"
+      "PDF→JPG 反向预建媒体行，第1页获得最高行号。",
+      "JPG写入EXIF日期，默认最新优先图库按001、002、003显示。",
+      "文件名与应用内结果仍按正序。",
+      "附带严格自审文档。"
     ],
     "es": [
-      "Vista previa más nítida.",
-      "PDF con deslizamiento y doble toque para ampliar.",
-      "Widget 2×2 compacto con guía.",
-      "Animación suave al cargar."
+      "Filas en orden inverso: página 1 es la más reciente.",
+      "EXIF para que la galería muestre 001, 002, 003.",
+      "Nombres y resultado en orden normal.",
+      "Incluye auditoría."
     ]
   }
 }
