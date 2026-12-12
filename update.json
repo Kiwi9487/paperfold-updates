@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 23,
-  "versionName": "1.6.3",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.3-e4046a.apk",
-  "sha256": "e4046a799b2eff7f73b9050c96fa4308694a831acefab1fc314602116eb22918",
-  "size": 4250381,
+  "versionCode": 24,
+  "versionName": "1.6.4",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.4-31cdb0.apk",
+  "sha256": "31cdb02040ef533b3d32221e6e95126ed835f802c5d9d6de9913ce4b2d215f09",
+  "size": 4270827,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "电脑文件详情新增图片/PDF预览。",
-      "图片支持全屏缩放，PDF支持全屏翻页。",
-      "预览有大小上限和缓存，保存按钮直接可见。",
-      "APK/文档等格式显示说明。"
+      "电脑图片/PDF预览分辨率提升，小字更清楚。",
+      "PDF全屏左右滑动翻页，双击放大。",
+      "小部件缩成2×2并填满内容，添加引导和Toast。",
+      "预览加载加入淡入和轻微缩放。"
     ],
     "es": [
-      "Vista previa de imágenes y PDF en el PC.",
-      "Zoom a pantalla completa y páginas de PDF.",
-      "Límite y caché de vista previa; guardar visible.",
-      "Otros formatos muestran aviso."
+      "Vista previa más nítida.",
+      "PDF con deslizamiento y doble toque para ampliar.",
+      "Widget 2×2 compacto con guía.",
+      "Animación suave al cargar."
     ]
   }
 }
