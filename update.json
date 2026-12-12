@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 30,
-  "versionName": "1.7.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.7.0-eba2d6.apk",
-  "sha256": "eba2d6d4665e0c42516b2f26109192c46cac9ba452c3d4428d81a5347264f30c",
-  "size": 4434769,
+  "versionCode": 31,
+  "versionName": "1.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.8.0-3521bb.apk",
+  "sha256": "3521bbcbaccafda44dd4987a289c1fb8f362dc6aa5e4cd5d57949603c4cbcc7f",
+  "size": 4439356,
   "minSdk": 29,
   "publishedAt": "2026-12-13",
   "notes": {
     "zh": [
-      "电脑搜索重做为全屏手机搜索：自动聚焦、取消、清空、键盘搜索和 260ms 防抖。",
-      "搜索时隐藏底部标签栏，加入骨架屏、无结果提示、错误重试、匹配高亮和完整父路径。",
-      "输入区使用 IME inset，结果不会被软键盘压住；关闭时底栏延迟回归，避免动画交叉。",
-      "电脑页动效统一：数据点缓动淡入淡出、面板裁剪滑动、刷新状态交叉淡入、提示条展开收起。"
+      "关于页新增版权卡：© 2026 Paperfold Studio，保留所有权利。",
+      "设置里的「版权与许可」面板先展示 Paperfold 版权，再列出第三方组件。",
+      "项目新增 LICENSE 与 NOTICE.md；APK 内打包 copyright.txt。",
+      "第三方字体与库继续遵循各自许可。"
     ],
     "es": [
-      "La búsqueda del PC es ahora una búsqueda móvil a pantalla completa: enfoque automático, Cancelar, borrar, acción de teclado y 260 ms de espera.",
-      "La barra inferior se oculta al buscar; esqueleto, sin resultados, reintento, coincidencias resaltadas y ruta completa.",
-      "El área de entrada respeta el teclado; al cerrar, la barra vuelve con retraso para no cruzar animaciones.",
-      "Movimiento del PC unificado: punto de datos suavizado, paneles deslizantes, estados de actualización y avisos plegables."
+      "Nueva tarjeta de copyright en Acerca de: © 2026 Paperfold Studio. Todos los derechos reservados.",
+      "El panel «Copyright y licencias» muestra primero el copyright de Paperfold y después los componentes de terceros.",
+      "El proyecto incluye LICENSE y NOTICE.md; el APK empaqueta copyright.txt.",
+      "Las fuentes y bibliotecas de terceros mantienen sus propias licencias."
     ],
     "en": [
-      "PC search is now a full-screen mobile search: auto-focus, Cancel, clear, keyboard Search and a 260 ms debounce.",
-      "The tab bar hides while searching; skeleton, empty state, retry, highlighted matches and full parent paths.",
-      "The input area respects the keyboard; on close the tab bar returns after the search layer has gone.",
-      "PC motion unified: eased data dot, clipped sliding panels, crossfaded refresh states and expanding notices."
+      "A copyright card in About: © 2026 Paperfold Studio. All rights reserved.",
+      "The “Copyright and licences” panel now shows Paperfold copyright before third-party components.",
+      "The project now includes LICENSE and NOTICE.md; the APK packages copyright.txt.",
+      "Third-party fonts and libraries keep their own licences."
     ]
   }
 }
