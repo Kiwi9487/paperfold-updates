@@ -1,24 +1,20 @@
 {
   "schema": 1,
-  "versionCode": 25,
-  "versionName": "1.6.5",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.5-b730fe.apk",
-  "sha256": "b730fe44f9516fe0395f2247da44df8ed9e9e91f29596bd40d4fee13392738d7",
-  "size": 4272211,
+  "versionCode": 26,
+  "versionName": "1.6.6",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.6-ee0222.apk",
+  "sha256": "ee0222a51374d5317b54d2b0a4f3f327fccd25a48defc0133ec81826c82a4773",
+  "size": 4278036,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "PDF→JPG 反向预建媒体行，第1页获得最高行号。",
-      "JPG写入EXIF日期，默认最新优先图库按001、002、003显示。",
-      "文件名与应用内结果仍按正序。",
-      "附带严格自审文档。"
+      "P1 集中修复：旧4×2自适应、PDF分页内存/失败态、缓存上限、通用系统文案、单一文件名入口、快捷方式标签、磁贴轮询、pending清理。",
+      "图库顺序保持001/002/003。"
     ],
     "es": [
-      "Filas en orden inverso: página 1 es la más reciente.",
-      "EXIF para que la galería muestre 001, 002, 003.",
-      "Nombres y resultado en orden normal.",
-      "Incluye auditoría."
+      "Correcciones P1: widget adaptable, PDF, caché, marca genérica, nombre único, atajos, baldosa y pending.",
+      "Orden 001/002/003."
     ]
   }
 }
