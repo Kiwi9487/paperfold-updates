@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "versionCode": 20,
-  "versionName": "1.6.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.0-3a5991.apk",
-  "sha256": "3a5991083ab5b885b4681084b73d653b5728694368556cfff9823d3ba0d4a2f5",
-  "size": 4158182,
+  "versionCode": 21,
+  "versionName": "1.6.1",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.6.1-e030f4.apk",
+  "sha256": "e030f45c826746be3a747d8d41399abe640e9ad5022016b042e7c555f660345e",
+  "size": 4160002,
   "minSdk": 29,
   "publishedAt": "2026-12-12",
   "notes": {
     "zh": [
-      "电脑自动重连：电脑刚开机、服务晚启动，也会自动连上。",
-      "局域网发现增加网段扫描，UDP被拦或IP变了也能找到。",
-      "图片转PDF新增文件名栏和独立命名面板。",
-      "Xiaomi 14 Pro/HyperOS：120Hz、预测返回、快捷方式、控制中心磁贴。"
+      "更新清单改用 GitHub Raw 主源，不再消耗 API 每小时 60 次的限额。",
+      "遇到 403/限流会自动切换备用源，不再只显示 HTTP 403。",
+      "旧版本保存的 GitHub API 地址会自动迁移到 Raw。",
+      "清单请求加时间戳，绕过 Raw CDN 的 5 分钟缓存。"
     ],
     "es": [
-      "El PC se reconecta solo al arrancar.",
-      "Escaneo de red local si UDP falla o cambia la IP.",
-      "Fotos a PDF con barra y panel de nombre.",
-      "Xiaomi 14 Pro/HyperOS: 120 Hz, atrás predictivo, atajos y baldosa."
+      "El manifiesto usa GitHub Raw como fuente principal, sin el límite de 60 peticiones/hora.",
+      "Si hay 403 o límite, cambia a la fuente alternativa.",
+      "Las direcciones API antiguas se migran a Raw.",
+      "La marca de tiempo evita la caché de 5 minutos."
     ]
   }
 }
