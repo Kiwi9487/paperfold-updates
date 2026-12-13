@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 36,
-  "versionName": "1.9.3",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.9.3-0046a8.apk",
-  "sha256": "0046a8904ded87a88c497cc27d6969cb0cbd260b20ef2c8e546ab479a245e173",
-  "size": 4484320,
+  "versionCode": 37,
+  "versionName": "1.9.4",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.9.4-4b73c6.apk",
+  "sha256": "4b73c6aaeb472f83a0cabfe0a1be201934a51c2f1874bd58f201061f0c497cb8",
+  "size": 4486509,
   "minSdk": 29,
   "publishedAt": "2026-12-13",
   "notes": {
     "zh": [
-      "顶部 Hero 改为可识别的桌面显示器与文件卡，移除纸张叠、黑色方块和波纹。",
-      "连接页手机收窄，笔记本下移，底座与手机底部对齐。",
-      "保留连接页扫描、数据点、自动重连。",
-      "拖拽排序、底部卡片、搜索与版权不回退。"
+      "修复 Android 15 上所有 PDF 预览失败：PdfRenderer 改用 ARGB_8888，再压缩为 RGB_565 缓存。",
+      "电脑离线自动重连改为每 8 秒一次，并改为静默尝试；手动「Search again」随时可用。",
+      "电脑端服务增加登录启动兜底：启动文件夹快捷方式 + HKCU Run 键。",
+      "保留拖拽让位、底部卡片、搜索与版权署名。"
     ],
     "es": [
-      "El Hero es ahora un monitor de escritorio reconocible con tarjetas de archivos; sin papeles, bloque negro ni ondas.",
-      "Móvil de conexión más estrecho; portátil más abajo, con la base alineada al móvil.",
-      "Se mantienen ondas, punto de datos y reconexión.",
-      "Arrastre, tarjetas inferiores, búsqueda y copyright se mantienen."
+      "Corregida la vista previa de PDF en Android 15: PdfRenderer usa ARGB_8888 y luego compacta a RGB_565.",
+      "La reconexión automática pasa a cada 8 segundos y es silenciosa; «Buscar de nuevo» sigue disponible.",
+      "El servicio del PC arranca al iniciar sesión con carpeta Inicio y clave Run de HKCU.",
+      "Se mantienen arrastre, tarjetas inferiores, búsqueda y copyright."
     ],
     "en": [
-      "The Hero is now a recognisable desktop monitor with file cards; paper stack, black block and rings are removed.",
-      "The connection phone is narrower; the laptop sits lower with its base aligned to the phone bottom.",
-      "Scanning rings, data dot and reconnection are kept.",
-      "Drag reorder, footer cards, search and copyright are unchanged."
+      "Fixed all PDF previews on Android 15: PdfRenderer renders in ARGB_8888 and compacts to RGB_565 for the cache.",
+      "Offline reconnect now runs every 8 seconds and is silent; Search again is always available.",
+      "The PC service starts at logon with redundant Startup-folder and HKCU Run entries.",
+      "Drag reordering, footer cards, search and copyright are unchanged."
     ]
   }
 }
