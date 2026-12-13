@@ -1,29 +1,26 @@
 {
   "schema": 1,
-  "versionCode": 31,
-  "versionName": "1.8.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.8.0-3521bb.apk",
-  "sha256": "3521bbcbaccafda44dd4987a289c1fb8f362dc6aa5e4cd5d57949603c4cbcc7f",
-  "size": 4439356,
+  "versionCode": 32,
+  "versionName": "1.8.1",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.8.1-22f59d.apk",
+  "sha256": "22f59df001cfebf8455a64ed3d5dece3aef9136d1038a69e7c04826e43701e77",
+  "size": 4440666,
   "minSdk": 29,
   "publishedAt": "2026-12-13",
   "notes": {
     "zh": [
-      "关于页新增版权卡：© 2026 Paperfold Studio，保留所有权利。",
-      "设置里的「版权与许可」面板先展示 Paperfold 版权，再列出第三方组件。",
-      "项目新增 LICENSE 与 NOTICE.md；APK 内打包 copyright.txt。",
-      "第三方字体与库继续遵循各自许可。"
+      "版权署名更新为创作者真实姓名：Wenzhe Qiu。",
+      "关于页、版权与许可面板、LICENSE、NOTICE 与 APK 内版权文本全部同步。",
+      "第三方字体与库仍遵循各自许可。"
     ],
     "es": [
-      "Nueva tarjeta de copyright en Acerca de: © 2026 Paperfold Studio. Todos los derechos reservados.",
-      "El panel «Copyright y licencias» muestra primero el copyright de Paperfold y después los componentes de terceros.",
-      "El proyecto incluye LICENSE y NOTICE.md; el APK empaqueta copyright.txt.",
+      "La titularidad usa ahora el nombre real del creador: Wenzhe Qiu.",
+      "Acerca de, Copyright y licencias, LICENSE, NOTICE y el texto incluido en el APK están sincronizados.",
       "Las fuentes y bibliotecas de terceros mantienen sus propias licencias."
     ],
     "en": [
-      "A copyright card in About: © 2026 Paperfold Studio. All rights reserved.",
-      "The “Copyright and licences” panel now shows Paperfold copyright before third-party components.",
-      "The project now includes LICENSE and NOTICE.md; the APK packages copyright.txt.",
+      "Copyright now names the creator's real name: Wenzhe Qiu.",
+      "About, Copyright and licences, LICENSE, NOTICE and the copyright text inside the APK all match.",
       "Third-party fonts and libraries keep their own licences."
     ]
   }
