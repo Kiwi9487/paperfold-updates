@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 33,
-  "versionName": "1.9.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.9.0-526906.apk",
-  "sha256": "526906b67c10850d61d66fe1f2ca31bc4108f3e6406afdb11f1999d9c62e8109",
-  "size": 4461664,
+  "versionCode": 34,
+  "versionName": "1.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.9.1-03958f.apk",
+  "sha256": "03958f41429f9c94cfcf10ebce004b637b0eddfb0c6720c373709d73ed034027",
+  "size": 4480145,
   "minSdk": 29,
   "publishedAt": "2026-12-13",
   "notes": {
     "zh": [
-      "修复英语/西语模式残留中文错误句：电脑错误改为资源 ID，渲染时按当前语言翻译。",
-      "电脑离线/连接页重做：插画、扫描波纹、三步确认、全宽重试、手动地址面板。",
-      "连接状态交叉淡入，手动地址自动聚焦并使用键盘 inset。",
-      "搜索、预览与版权页不回退；第三方组件许可不变。"
+      "JPG → PDF 拖拽排序重做：其它照片实时让位、弹簧动画、页码同步、浮层和跨项触觉。",
+      "底部设置与文件名改为稍大的卡片，增加底色、边框和两行摘要。",
+      "电脑页顶部固定插画改为纸张/文件夹与信号波纹，避免与连接页电脑+手机插画重复。",
+      "照片旋转增加弹簧动画；搜索、连接页与版权页不回退。"
     ],
     "es": [
-      "Corregidos los errores en chino dentro de inglés/español: el PC guarda IDs de recursos y traduce al renderizar.",
-      "Página sin conexión del PC rediseñada: ilustración, ondas, tres pasos, reintento y dirección manual.",
-      "Los estados de conexión se cruzan con fundido; la dirección manual respeta el teclado.",
-      "Búsqueda, vista previa y copyright se mantienen."
+      "Reordenación JPG → PDF: las fotos se apartan con muelle, números de página sincronizados, capa flotante y háptica.",
+      "Ajustes y nombre de archivo ahora son tarjetas algo mayores con fondo, borde y resumen de dos líneas.",
+      "La ilustración fija del PC es una carpeta de papel con señal, distinta de la de conexión.",
+      "La rotación usa muelle; búsqueda, conexión y copyright se mantienen."
     ],
     "en": [
-      "Fixed Chinese error sentences in English/Spanish: PC errors now store resource IDs and translate at render time.",
-      "Redesigned PC offline state: illustration, scanning rings, three-step help, full-width retry and a manual-address sheet.",
-      "Connection states crossfade; the manual address field respects the keyboard and auto-focuses.",
-      "Search, preview and copyright are unchanged; third-party licences remain."
+      "JPG → PDF drag reorder: rows move aside with a spring, page numbers sync, a floating row follows the finger and ticks on each crossing.",
+      "Footer settings and file-name are slightly larger cards with background, border and a two-line summary.",
+      "The fixed PC hero art is now a paper folder with a signal beacon, distinct from the connection illustration.",
+      "Photo rotation springs; search, connection and copyright are unchanged."
     ]
   }
 }
