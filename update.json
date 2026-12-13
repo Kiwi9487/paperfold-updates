@@ -1,27 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 32,
-  "versionName": "1.8.1",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.8.1-22f59d.apk",
-  "sha256": "22f59df001cfebf8455a64ed3d5dece3aef9136d1038a69e7c04826e43701e77",
-  "size": 4440666,
+  "versionCode": 33,
+  "versionName": "1.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.9.0-526906.apk",
+  "sha256": "526906b67c10850d61d66fe1f2ca31bc4108f3e6406afdb11f1999d9c62e8109",
+  "size": 4461664,
   "minSdk": 29,
   "publishedAt": "2026-12-13",
   "notes": {
     "zh": [
-      "版权署名更新为创作者真实姓名：Wenzhe Qiu。",
-      "关于页、版权与许可面板、LICENSE、NOTICE 与 APK 内版权文本全部同步。",
-      "第三方字体与库仍遵循各自许可。"
+      "修复英语/西语模式残留中文错误句：电脑错误改为资源 ID，渲染时按当前语言翻译。",
+      "电脑离线/连接页重做：插画、扫描波纹、三步确认、全宽重试、手动地址面板。",
+      "连接状态交叉淡入，手动地址自动聚焦并使用键盘 inset。",
+      "搜索、预览与版权页不回退；第三方组件许可不变。"
     ],
     "es": [
-      "La titularidad usa ahora el nombre real del creador: Wenzhe Qiu.",
-      "Acerca de, Copyright y licencias, LICENSE, NOTICE y el texto incluido en el APK están sincronizados.",
-      "Las fuentes y bibliotecas de terceros mantienen sus propias licencias."
+      "Corregidos los errores en chino dentro de inglés/español: el PC guarda IDs de recursos y traduce al renderizar.",
+      "Página sin conexión del PC rediseñada: ilustración, ondas, tres pasos, reintento y dirección manual.",
+      "Los estados de conexión se cruzan con fundido; la dirección manual respeta el teclado.",
+      "Búsqueda, vista previa y copyright se mantienen."
     ],
     "en": [
-      "Copyright now names the creator's real name: Wenzhe Qiu.",
-      "About, Copyright and licences, LICENSE, NOTICE and the copyright text inside the APK all match.",
-      "Third-party fonts and libraries keep their own licences."
+      "Fixed Chinese error sentences in English/Spanish: PC errors now store resource IDs and translate at render time.",
+      "Redesigned PC offline state: illustration, scanning rings, three-step help, full-width retry and a manual-address sheet.",
+      "Connection states crossfade; the manual address field respects the keyboard and auto-focuses.",
+      "Search, preview and copyright are unchanged; third-party licences remain."
     ]
   }
 }
