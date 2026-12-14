@@ -1,30 +1,27 @@
 {
   "schema": 1,
-  "versionCode": 44,
-  "versionName": "1.13.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.13.0-7ee28fdd.apk",
-  "sha256": "7ee28fdd254df389dae5992a75604824e710f9fa916559f217adc92c8d9097a3",
-  "size": 10770214,
+  "versionCode": 45,
+  "versionName": "1.13.1",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.13.1-adbf3c44.apk",
+  "sha256": "adbf3c444fb0417b8b14f8ac1e84c6098a91e16cb4cb2a421d257758f934948f",
+  "size": 10770200,
   "minSdk": 29,
   "publishedAt": "2026-12-14",
   "notes": {
     "zh": [
-      "四个主页面共用同一套页头、标题层级、22dp 水平边距、圆角与底部留白；电脑页增加与其他页面一致的标题区，同时保留渐变连接卡片、显示器插画、模式切换与文件列表。",
-      "应用内左上角 BrandMark 改用真实启动图标（双箭头、折页与橙色印章），不再使用手绘近似图；网站、GitHub、favicon、电脑页与 Windows 快捷方式从同一份 512px 源图派生。",
-      "次级页面统一 22dp 水平边距；作品库文件夹位置标签隐藏时间戳；官网与 GitHub 展示更新为干净的三语内容，营销截图使用合成样本并去除状态栏。",
-      "保留作品库、转换、压缩、密码 PDF、电脑互传、设置与既有图标家族；上一版的全部功能继续可用。"
+      "电脑页的刷新图标改为更清晰、没有重叠箭头的单向刷新图标；图标家族来源同步更新。",
+      "电脑页顶部固定连接卡片保持原样并上移 8dp；Recent 与 Folders 文件列表的底部渐变区域下移 16dp，滚动时能多看到一点内容。",
+      "应用底部主界面导航栏整体上移 6dp；其余页面结构和功能不变。"
     ],
     "es": [
-      "Las cuatro páginas principales comparten cabecera, jerarquía de títulos, márgenes horizontales de 22dp, esquinas y margen inferior. La página de PC añade un bloque de título coherente y conserva su tarjeta degradada de conexión, la ilustración del monitor, el selector de modo y la lista de archivos.",
-      "La BrandMark superior izquierda usa ahora el icono real de la app —flechas dobles, hoja doblada y sello naranja— en lugar de una aproximación dibujada. La web, GitHub, el favicon, la página de PC y el acceso de Windows parten del mismo original de 512px.",
-      "Las páginas secundarias usan los mismos márgenes horizontales de 22dp; las etiquetas de ubicación de Obras ocultan las marcas de tiempo. La web y GitHub se renuevan en tres idiomas con capturas sintéticas limpias y sin barra de estado.",
-      "Se conservan Obras, conversión, compresión, PDF con contraseña, conexión con PC, Ajustes y la familia de iconos existente."
+      "El icono de actualizar de la página de PC pasa a una flecha circular simple, más clara y sin trazos superpuestos; la fuente de la familia de iconos se actualiza.",
+      "La tarjeta fija de conexión sube 8dp sin cambiar su estructura; la zona de degradado inferior de las listas Recent y Folders baja 16dp para mostrar un poco más de contenido al desplazarse.",
+      "La barra de navegación inferior sube 6dp; el resto de la estructura y funciones no cambia."
     ],
     "en": [
-      "All four main pages now share one masthead, title hierarchy, 22dp horizontal margins, corners and bottom inset. The PC page gains a matching title block while keeping its gradient connection card, monitor illustration, mode switch and file list.",
-      "The in-app top-left BrandMark now uses the real launcher artwork — two arrows, folded page and orange seal — instead of a hand-drawn approximation. The website, GitHub, favicon, PC page and Windows shortcut derive from the same 512px master.",
-      "Secondary pages use the same 22dp horizontal margins; Works folder location labels drop timestamps. The website and GitHub showcase are rebuilt in three languages with clean synthetic screenshots and no status bars.",
-      "Works, conversion, compression, password PDFs, PC transfer, Settings and the existing icon family are preserved; every previous feature remains available."
+      "The PC page's refresh glyph is now a cleaner single circular arrow with no overlapping strokes; the shared icon-family source is updated.",
+      "The fixed connection card at the top of the PC page moves up 8dp with no structural change; the bottom gradient of the Recent and Folders file lists moves down 16dp to reveal a little more content while scrolling.",
+      "The bottom tab bar moves up 6dp; other page structures and features stay unchanged."
     ]
   }
 }
