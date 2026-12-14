@@ -1,27 +1,27 @@
 {
   "schema": 1,
-  "versionCode": 45,
-  "versionName": "1.13.1",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.13.1-adbf3c44.apk",
-  "sha256": "adbf3c444fb0417b8b14f8ac1e84c6098a91e16cb4cb2a421d257758f934948f",
-  "size": 10770200,
+  "versionCode": 46,
+  "versionName": "1.13.2",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.13.2-74ff0b30.apk",
+  "sha256": "74ff0b3046011b38ed416e5665465eda638db398c773dfaaaf5e954f13f39e96",
+  "size": 10770214,
   "minSdk": 29,
   "publishedAt": "2026-12-14",
   "notes": {
     "zh": [
-      "电脑页的刷新图标改为更清晰、没有重叠箭头的单向刷新图标；图标家族来源同步更新。",
-      "电脑页顶部固定连接卡片保持原样并上移 8dp；Recent 与 Folders 文件列表的底部渐变区域下移 16dp，滚动时能多看到一点内容。",
-      "应用底部主界面导航栏整体上移 6dp；其余页面结构和功能不变。"
+      "电脑页的文件滚动区继续向下扩展：底部渐变与列表留白同步下移，导航栏不跟着上移，保留舒适间距。",
+      "电脑页固定连接卡片保持原结构，位置不变。",
+      "官网在现有设计上加入克制的高级动效：首屏手机微视差、滚动章节渐入、图标家族入境描边、导航当前章节高亮、CTA 光标柔光与更流畅的移动端菜单；支持减少动效与无脚本降级。"
     ],
     "es": [
-      "El icono de actualizar de la página de PC pasa a una flecha circular simple, más clara y sin trazos superpuestos; la fuente de la familia de iconos se actualiza.",
-      "La tarjeta fija de conexión sube 8dp sin cambiar su estructura; la zona de degradado inferior de las listas Recent y Folders baja 16dp para mostrar un poco más de contenido al desplazarse.",
-      "La barra de navegación inferior sube 6dp; el resto de la estructura y funciones no cambia."
+      "La zona de desplazamiento de archivos de la página de PC se extiende más hacia abajo: el degradado inferior y el margen de la lista bajan juntos; la barra de navegación no se mueve y conserva una distancia cómoda.",
+      "La tarjeta fija de conexión de la página de PC mantiene su estructura y posición.",
+      "La web añade movimiento sobrio sobre el diseño actual: microparalaje de los móviles en portada, aparición al hacer scroll, trazado de los iconos al entrar, sección activa en la navegación, luz suave en el CTA y un menú móvil más fluido; respeta Reducir movimiento y funciona sin JavaScript."
     ],
     "en": [
-      "The PC page's refresh glyph is now a cleaner single circular arrow with no overlapping strokes; the shared icon-family source is updated.",
-      "The fixed connection card at the top of the PC page moves up 8dp with no structural change; the bottom gradient of the Recent and Folders file lists moves down 16dp to reveal a little more content while scrolling.",
-      "The bottom tab bar moves up 6dp; other page structures and features stay unchanged."
+      "The PC file list scroll area extends further down: the bottom gradient and list padding move together while the bottom navigation stays where it is with a comfortable gap.",
+      "The fixed connection card on the PC page keeps its structure and position.",
+      "The site adds restrained, premium motion to the existing design: subtle hero phone parallax, scroll-triggered entrances, icon-family strokes drawing on entry, active-section navigation, a pointer-following CTA glow and a smoother mobile menu; it respects Reduce Motion and degrades gracefully without JavaScript."
     ]
   }
 }
