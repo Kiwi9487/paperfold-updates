@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 37,
-  "versionName": "1.9.4",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.9.4-4b73c6.apk",
-  "sha256": "4b73c6aaeb472f83a0cabfe0a1be201934a51c2f1874bd58f201061f0c497cb8",
-  "size": 4486509,
+  "versionCode": 38,
+  "versionName": "1.9.5",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.9.5-75e770.apk",
+  "sha256": "75e770ee4eb0d00e91dfc0bfc037a9eecec7ff3d00c794e5c6d13f1fd51bebb6",
+  "size": 4488610,
   "minSdk": 29,
-  "publishedAt": "2026-12-13",
+  "publishedAt": "2026-12-14",
   "notes": {
     "zh": [
-      "修复 Android 15 上所有 PDF 预览失败：PdfRenderer 改用 ARGB_8888，再压缩为 RGB_565 缓存。",
-      "电脑离线自动重连改为每 8 秒一次，并改为静默尝试；手动「Search again」随时可用。",
-      "电脑端服务增加登录启动兜底：启动文件夹快捷方式 + HKCU Run 键。",
-      "保留拖拽让位、底部卡片、搜索与版权署名。"
+      "修复拖拽松手后列表向底部瞬移：按顶部可见行保持视口，不再跟着被拖行锚定。",
+      "每个主页标签和二级页面保存独立滚动状态；返回时回到进入前同一位置。",
+      "重新打开同一二级页面从新页面开始。",
+      "保留 PDF 预览、8 秒重连、电脑端登录自启与既有动效。"
     ],
     "es": [
-      "Corregida la vista previa de PDF en Android 15: PdfRenderer usa ARGB_8888 y luego compacta a RGB_565.",
-      "La reconexión automática pasa a cada 8 segundos y es silenciosa; «Buscar de nuevo» sigue disponible.",
-      "El servicio del PC arranca al iniciar sesión con carpeta Inicio y clave Run de HKCU.",
-      "Se mantienen arrastre, tarjetas inferiores, búsqueda y copyright."
+      "Corregido el salto al final al soltar una foto: se conserva la fila superior visible.",
+      "Cada pestaña y página secundaria guarda su desplazamiento y vuelve a la misma posición.",
+      "Reabrir una página secundaria empieza de nuevo.",
+      "Se mantienen la vista previa PDF, reconexión de 8 s, autoinicio y animaciones."
     ],
     "en": [
-      "Fixed all PDF previews on Android 15: PdfRenderer renders in ARGB_8888 and compacts to RGB_565 for the cache.",
-      "Offline reconnect now runs every 8 seconds and is silent; Search again is always available.",
-      "The PC service starts at logon with redundant Startup-folder and HKCU Run entries.",
-      "Drag reordering, footer cards, search and copyright are unchanged."
+      "Fixed the drop-to-bottom jump in photo reordering by keeping the current top visible row.",
+      "Every tab and secondary page saves its own scroll position and returns to it.",
+      "Reopening a secondary page starts fresh.",
+      "PDF preview, 8-second reconnect, PC logon autostart and existing motion are kept."
     ]
   }
 }
