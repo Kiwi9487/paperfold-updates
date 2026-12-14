@@ -1,27 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 43,
-  "versionName": "1.12.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.12.0-f1655d5b.apk",
-  "sha256": "f1655d5b133a3efa3ec78233dcb46a7d8d6ab1943c5931f5520bcc875c36a387",
-  "size": 10673544,
+  "versionCode": 44,
+  "versionName": "1.13.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.13.0-7ee28fdd.apk",
+  "sha256": "7ee28fdd254df389dae5992a75604824e710f9fa916559f217adc92c8d9097a3",
+  "size": 10770214,
   "minSdk": 29,
   "publishedAt": "2026-12-14",
   "notes": {
     "zh": [
-      "作品页重新设计：按时间或标题排序、图片/PDF 筛选、常驻多选操作栏、忽略大小写与重音的搜索，以及更清晰的空状态；回收站显示剩余保留天数，恢复与永久删除操作更明确。",
-      "以手机应用图标为基准建立整套圆角线性图标，替换应用内全部 Material 图标；同步统一通知、快捷方式、小组件、网站、电脑页与 Windows 快捷方式。",
-      "移除 Material 图标扩展依赖，图标来源集中维护；新增图标路径、回收站倒计时和作品搜索的回归测试。"
+      "四个主页面共用同一套页头、标题层级、22dp 水平边距、圆角与底部留白；电脑页增加与其他页面一致的标题区，同时保留渐变连接卡片、显示器插画、模式切换与文件列表。",
+      "应用内左上角 BrandMark 改用真实启动图标（双箭头、折页与橙色印章），不再使用手绘近似图；网站、GitHub、favicon、电脑页与 Windows 快捷方式从同一份 512px 源图派生。",
+      "次级页面统一 22dp 水平边距；作品库文件夹位置标签隐藏时间戳；官网与 GitHub 展示更新为干净的三语内容，营销截图使用合成样本并去除状态栏。",
+      "保留作品库、转换、压缩、密码 PDF、电脑互传、设置与既有图标家族；上一版的全部功能继续可用。"
     ],
     "es": [
-      "Obras se rediseña: orden por fecha o título, filtros de imagen/PDF, barra de selección múltiple siempre visible, búsqueda sin distinción de mayúsculas ni tildes y estados vacíos más claros; la papelera muestra los días restantes y acciones de restaurar/eliminar más claras.",
-      "Nueva familia de iconos lineales trazada desde el icono de la app; sustituye todas las variantes Material y unifica notificaciones, accesos directos, widget, web, página de PC y accesos de Windows.",
-      "Se elimina la dependencia de iconos Material para centralizar la fuente de los iconos y se añaden pruebas de rutas, caducidad de la papelera y búsqueda de Obras."
+      "Las cuatro páginas principales comparten cabecera, jerarquía de títulos, márgenes horizontales de 22dp, esquinas y margen inferior. La página de PC añade un bloque de título coherente y conserva su tarjeta degradada de conexión, la ilustración del monitor, el selector de modo y la lista de archivos.",
+      "La BrandMark superior izquierda usa ahora el icono real de la app —flechas dobles, hoja doblada y sello naranja— en lugar de una aproximación dibujada. La web, GitHub, el favicon, la página de PC y el acceso de Windows parten del mismo original de 512px.",
+      "Las páginas secundarias usan los mismos márgenes horizontales de 22dp; las etiquetas de ubicación de Obras ocultan las marcas de tiempo. La web y GitHub se renuevan en tres idiomas con capturas sintéticas limpias y sin barra de estado.",
+      "Se conservan Obras, conversión, compresión, PDF con contraseña, conexión con PC, Ajustes y la familia de iconos existente."
     ],
     "en": [
-      "Works is redesigned: sort by date or title, filter images or PDFs, a persistent multi-select bar, accent- and case-insensitive search and clearer empty states; Trash now shows days left and clearer restore and delete actions.",
-      "A new line-icon family based on the phone's app icon replaces every Material icon and unifies notifications, shortcuts, the widget, website, PC page and Windows shortcuts.",
-      "Removed the Material icons dependency so icons have a single maintainable source; added regression tests for icon paths, Trash countdown and Works search."
+      "All four main pages now share one masthead, title hierarchy, 22dp horizontal margins, corners and bottom inset. The PC page gains a matching title block while keeping its gradient connection card, monitor illustration, mode switch and file list.",
+      "The in-app top-left BrandMark now uses the real launcher artwork — two arrows, folded page and orange seal — instead of a hand-drawn approximation. The website, GitHub, favicon, PC page and Windows shortcut derive from the same 512px master.",
+      "Secondary pages use the same 22dp horizontal margins; Works folder location labels drop timestamps. The website and GitHub showcase are rebuilt in three languages with clean synthetic screenshots and no status bars.",
+      "Works, conversion, compression, password PDFs, PC transfer, Settings and the existing icon family are preserved; every previous feature remains available."
     ]
   }
 }
