@@ -1,36 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 40,
-  "versionName": "1.11.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.11.0-808e8d83.apk",
-  "sha256": "808e8d833cca405c158b0827510a52c7558d17c694231daf0a3281e8c97bfd57",
-  "size": 10613316,
+  "versionCode": 41,
+  "versionName": "1.11.1",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.11.1-5381ab3e.apk",
+  "sha256": "5381ab3e442489c843bd400f2e92a492c667075da12f935bc5408f86fb221aa1",
+  "size": 10613322,
   "minSdk": 29,
   "publishedAt": "2026-12-14",
   "notes": {
     "zh": [
-      "英式英语与国际英语拆成两套：en-GB 做英式拼写审校，values-en 使用美式/国际拼写。",
-      "PC 状态页支持中文、英语、西班牙语，按浏览器语言自动选择，也可以手动切换。",
-      "统一品牌：中文界面用「纸间」，英语/西语界面用 Paperfold；更新页只保留近期正式发布说明，去掉「西语版」等阶段性标记。",
-      "版本号、构建日期和最新更新说明从 release-meta.json 统一生成，不再手写漂移。",
-      "图标统一为线性 Outlined 语言；新增「减少动效」开关，关闭首页、PC 页和进度页的循环装饰动画。",
-      "建立深色、横屏、大字体和平板的视觉回归清单与基线截图目录。"
+      "底部导航上提一点点，不再贴住底部。",
+      "电脑页的搜索、上传和刷新按钮稍微放大，并加入柔和的暖色背景，风格保持一致。",
+      "电脑文件访问范围新增 D:\\2 BACH A。",
+      "手机上传目录迁到桌面 Paperfold，旧的手机上传文件夹已移除；桌面配对码快捷方式与开机项改名 Paperfold。"
     ],
     "es": [
-      "Inglés británico e internacional separados: en-GB con ortografía británica revisada y values-en con ortografía estadounidense/internacional.",
-      "La página del PC habla chino, inglés y español, elige el idioma del navegador y permite cambiarlo.",
-      "Marca unificada: 纸间 en chino y Paperfold en inglés/español; solo las notas recientes en la página de actualizaciones, sin marcas de desarrollo.",
-      "Versión, fecha de compilación y notas más recientes se generan desde release-meta.json.",
-      "Iconos lineales unificados y ajuste «Reducir movimiento» para detener las animaciones decorativas en bucles.",
-      "Lista de regresión visual para modo oscuro, horizontal, texto grande y tableta."
+      "La barra inferior sube un poco para no pegarse al borde.",
+      "Los botones de buscar, subir y actualizar del PC son ligeramente más grandes y tienen un fondo cálido suave, sin cambiar el estilo.",
+      "El alcance de archivos del PC ahora incluye D:\\2 BACH A.",
+      "Las subidas del móvil van a Paperfold en el escritorio; la carpeta antigua se eliminó y los accesos directos pasan a llamarse Paperfold."
     ],
     "en": [
-      "British and international English are now separate editions: en-GB has reviewed British spelling, while values-en uses US/international spelling.",
-      "The PC page speaks Chinese, English and Spanish, follows the browser language and can be switched manually.",
-      "One brand voice: 纸间 in Chinese, Paperfold in English and Spanish; the update page shows only recent release notes and no work-in-progress labels.",
-      "Version, build date and latest release notes are generated from release-meta.json instead of drifting across code and resources.",
-      "Icons now use one outlined line style, and a Reduce motion setting stops looping decorative animation on Home, PC and progress screens.",
-      "Added a visual regression checklist and baseline folder for dark mode, landscape, large text and tablets."
+      "The bottom navigation sits a little higher so it no longer hugs the edge.",
+      "The PC search, upload and refresh controls are slightly larger with a soft warm background, keeping the same style.",
+      "The PC file scope now includes D:\\2 BACH A.",
+      "Phone uploads now go to Paperfold on the desktop; the old upload folder was removed and the desktop pairing shortcut and startup entry are named Paperfold."
     ]
   }
 }
