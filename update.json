@@ -1,21 +1,27 @@
 {
   "schema": 1,
-  "versionCode": 42,
-  "versionName": "1.11.2",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.11.2-8e7dcd60.apk",
-  "sha256": "8e7dcd602a746107ffb575b119104723df8c16bd35c52513256b869314179433",
-  "size": 10613332,
+  "versionCode": 43,
+  "versionName": "1.12.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.12.0-f24b566e.apk",
+  "sha256": "f24b566e5a2c8f13e92ba500911ee399926e962cc72049a292242533aec7206d",
+  "size": 10670778,
   "minSdk": 29,
   "publishedAt": "2026-12-14",
   "notes": {
     "zh": [
-      "底部导航再上提一点点，离屏幕底边更从容；其余样式和操作保持不变。"
+      "作品页重新设计：按时间或标题排序、图片/PDF 筛选、常驻多选操作栏、忽略大小写与重音的搜索，以及更清晰的空状态；回收站显示剩余保留天数，恢复与永久删除操作更明确。",
+      "以手机应用图标为基准建立整套圆角线性图标，替换应用内全部 Material 图标；同步统一通知、快捷方式、小组件、网站、电脑页与 Windows 快捷方式。",
+      "移除 Material 图标扩展依赖，图标来源集中维护；新增图标路径、回收站倒计时和作品搜索的回归测试。"
     ],
     "es": [
-      "La barra inferior sube un poco más; el resto del estilo y la navegación no cambian."
+      "Obras se rediseña: orden por fecha o título, filtros de imagen/PDF, barra de selección múltiple siempre visible, búsqueda sin distinción de mayúsculas ni tildes y estados vacíos más claros; la papelera muestra los días restantes y acciones de restaurar/eliminar más claras.",
+      "Nueva familia de iconos lineales trazada desde el icono de la app; sustituye todas las variantes Material y unifica notificaciones, accesos directos, widget, web, página de PC y accesos de Windows.",
+      "Se elimina la dependencia de iconos Material para centralizar la fuente de los iconos y se añaden pruebas de rutas, caducidad de la papelera y búsqueda de Obras."
     ],
     "en": [
-      "The bottom navigation moves up a little further; all other styling and controls stay the same."
+      "Works is redesigned: sort by date or title, filter images or PDFs, a persistent multi-select bar, accent- and case-insensitive search and clearer empty states; Trash now shows days left and clearer restore and delete actions.",
+      "A new line-icon family based on the phone's app icon replaces every Material icon and unifies notifications, shortcuts, the widget, website, PC page and Windows shortcuts.",
+      "Removed the Material icons dependency so icons have a single maintainable source; added regression tests for icon paths, Trash countdown and Works search."
     ]
   }
 }
