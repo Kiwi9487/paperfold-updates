@@ -1,30 +1,33 @@
 {
   "schema": 1,
-  "versionCode": 38,
-  "versionName": "1.9.5",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.9.5-75e770.apk",
-  "sha256": "75e770ee4eb0d00e91dfc0bfc037a9eecec7ff3d00c794e5c6d13f1fd51bebb6",
-  "size": 4488610,
+  "versionCode": 39,
+  "versionName": "1.10.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.10.0-a9f101.apk",
+  "sha256": "a9f101e2ce6849f95eedf3b55b8be9e15fbb4e9a9aa8d62d04bec2d2f87b9216",
+  "size": 10700296,
   "minSdk": 29,
   "publishedAt": "2026-12-14",
   "notes": {
     "zh": [
-      "修复拖拽松手后列表向底部瞬移：按顶部可见行保持视口，不再跟着被拖行锚定。",
-      "每个主页标签和二级页面保存独立滚动状态；返回时回到进入前同一位置。",
-      "重新打开同一二级页面从新页面开始。",
-      "保留 PDF 预览、8 秒重连、电脑端登录自启与既有动效。"
+      "PC token 排除备份、共享范围收窄、配对失败限速。",
+      "后台转换前台服务、通知、进度收起、队列草稿恢复。",
+      "PDF 压缩新增保留文字模式与明确的扫描件模式。",
+      "PDF 密码支持、作品搜索/批量操作/回收站与撤销。",
+      "PC 状态页修复乱码并下载当前 APK；新增回归测试。"
     ],
     "es": [
-      "Corregido el salto al final al soltar una foto: se conserva la fila superior visible.",
-      "Cada pestaña y página secundaria guarda su desplazamiento y vuelve a la misma posición.",
-      "Reabrir una página secundaria empieza de nuevo.",
-      "Se mantienen la vista previa PDF, reconexión de 8 s, autoinicio y animaciones."
+      "Token del PC fuera de copias, carpetas compartidas limitadas y límite de intentos de emparejamiento.",
+      "Conversión en primer plano con notificación, progreso compacto y cola persistente.",
+      "Compresión PDF con modo Conservar texto y escaneo explícito.",
+      "PDF con contraseña, búsqueda, selección múltiple, papelera y deshacer.",
+      "Página del PC sin caracteres rotos, APK actual y pruebas de regresión."
     ],
     "en": [
-      "Fixed the drop-to-bottom jump in photo reordering by keeping the current top visible row.",
-      "Every tab and secondary page saves its own scroll position and returns to it.",
-      "Reopening a secondary page starts fresh.",
-      "PDF preview, 8-second reconnect, PC logon autostart and existing motion are kept."
+      "PC token excluded from backups, sharing limited to explicit folders, pairing rate limiting.",
+      "Foreground conversion service with notification, compact progress and persisted queue drafts.",
+      "PDF compression with Keep text and explicit Rasterise pages modes.",
+      "Password PDFs, Works search, multi-select, Trash and undo.",
+      "Readable PC page with current APK; added regression tests."
     ]
   }
 }
