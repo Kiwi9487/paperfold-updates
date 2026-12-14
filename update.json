@@ -1,30 +1,21 @@
 {
   "schema": 1,
-  "versionCode": 41,
-  "versionName": "1.11.1",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.11.1-5381ab3e.apk",
-  "sha256": "5381ab3e442489c843bd400f2e92a492c667075da12f935bc5408f86fb221aa1",
-  "size": 10613322,
+  "versionCode": 42,
+  "versionName": "1.11.2",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.11.2-8e7dcd60.apk",
+  "sha256": "8e7dcd602a746107ffb575b119104723df8c16bd35c52513256b869314179433",
+  "size": 10613332,
   "minSdk": 29,
   "publishedAt": "2026-12-14",
   "notes": {
     "zh": [
-      "底部导航上提一点点，不再贴住底部。",
-      "电脑页的搜索、上传和刷新按钮稍微放大，并加入柔和的暖色背景，风格保持一致。",
-      "电脑文件访问范围新增 D:\\2 BACH A。",
-      "手机上传目录迁到桌面 Paperfold，旧的手机上传文件夹已移除；桌面配对码快捷方式与开机项改名 Paperfold。"
+      "底部导航再上提一点点，离屏幕底边更从容；其余样式和操作保持不变。"
     ],
     "es": [
-      "La barra inferior sube un poco para no pegarse al borde.",
-      "Los botones de buscar, subir y actualizar del PC son ligeramente más grandes y tienen un fondo cálido suave, sin cambiar el estilo.",
-      "El alcance de archivos del PC ahora incluye D:\\2 BACH A.",
-      "Las subidas del móvil van a Paperfold en el escritorio; la carpeta antigua se eliminó y los accesos directos pasan a llamarse Paperfold."
+      "La barra inferior sube un poco más; el resto del estilo y la navegación no cambian."
     ],
     "en": [
-      "The bottom navigation sits a little higher so it no longer hugs the edge.",
-      "The PC search, upload and refresh controls are slightly larger with a soft warm background, keeping the same style.",
-      "The PC file scope now includes D:\\2 BACH A.",
-      "Phone uploads now go to Paperfold on the desktop; the old upload folder was removed and the desktop pairing shortcut and startup entry are named Paperfold."
+      "The bottom navigation moves up a little further; all other styling and controls stay the same."
     ]
   }
 }
