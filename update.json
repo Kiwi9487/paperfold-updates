@@ -1,26 +1,29 @@
 {
   "schema": 1,
-  "versionCode": 47,
-  "versionName": "1.14.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.14.0-fca253f8.apk",
-  "sha256": "fca253f8508a7e8efe837a818ced82fc2cb09dd001f90cc8ff96223ebbf74ff2",
-  "size": 10802369,
+  "versionCode": 48,
+  "versionName": "1.14.1",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.14.1-cff1d6ca.apk",
+  "sha256": "cff1d6ca29d3d5c7d094799b72b45886e19fa6b1dcc8e06e7090fa851bf2fe1a",
+  "size": 10803050,
   "minSdk": 29,
   "publishedAt": "2026-12-15",
   "notes": {
     "zh": [
+      "修复电脑端配对更新后手机一直停在连接中或离线的问题：旧配对令牌失效时，会自动清除令牌并提示重新输入电脑状态页上的 6 位配对码。",
       "公开 Early access 开始：官网新增 Android 与 Windows 电脑端下载页；Android 版可通过应用内更新升级。",
       "首次打开新增简短使用指南，说明 PDF ↔ JPG、图片转 PDF、电脑互传、文件导入方式与通知权限；设置里随时可以再次查看。",
       "新增「导出诊断」：只在这台手机上生成报告，包含应用版本、设备信息、最近转换记录与错误栈；可选择附带最近 Works 的文件名与路径。只有你主动分享时报告才会离开设备，不会自动上传。",
       "Windows 电脑端 Paperfold PC 1.0.0 同步发布：独立安装、托盘常驻、开机自启，可在浏览器中选择共享文件夹、收件箱并查看配对码；安装包暂未签名，可能触发 SmartScreen 提示。"
     ],
     "es": [
+      "Corrige que el móvil se quede en «conectando» o sin conexión cuando cambia el emparejamiento del PC: si se rechaza el token anterior, se borra y la app pide el nuevo código de 6 dígitos de la página del PC.",
       "Comienza el early access público: la web añade una página de descargas para Android y Windows; la versión Android se actualiza desde la propia app.",
       "La primera apertura incluye una guía breve sobre PDF ↔ JPG, fotos a PDF, conexión con el PC, importación de archivos y permisos de notificaciones; puedes volver a verla desde Ajustes.",
       "Nueva opción «Exportar diagnóstico»: genera un informe solo en este móvil con versión de la app, dispositivo, conversiones recientes y pilas de error; permite incluir nombres y rutas de los últimos registros de Works. El informe nunca se sube automáticamente y solo sale del dispositivo cuando tú decides compartirlo.",
       "Se publica Paperfold PC 1.0.0 para Windows: instalación independiente, bandeja del sistema, inicio automático, y una página en el navegador para elegir carpetas compartidas y la bandeja de entrada y ver el código de emparejamiento. El instalador aún no está firmado y puede mostrar un aviso de SmartScreen."
     ],
     "en": [
+      "Fixes the phone staying stuck on connecting or offline after the PC pairing changed: when the old pairing token is rejected, the token is cleared and the app asks for the new 6-digit code shown on the PC status page.",
       "Public early access begins: the website adds download pages for Android and Windows; the Android app can still update from inside the app.",
       "The first launch now includes a short guide to PDF ↔ JPG, photos to PDF, PC transfer, importing files and notification permission; it can be reopened from Settings.",
       "New “Export diagnostics”: a report generated only on this phone with the app version, device details, recent conversions and error stacks; you can optionally include titles and paths from the latest Works records. It leaves the device only when you choose to share it and is never uploaded automatically.",
