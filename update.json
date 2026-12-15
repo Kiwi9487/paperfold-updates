@@ -1,33 +1,36 @@
 {
   "schema": 1,
-  "versionCode": 48,
-  "versionName": "1.14.1",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.14.1-cff1d6ca.apk",
-  "sha256": "cff1d6ca29d3d5c7d094799b72b45886e19fa6b1dcc8e06e7090fa851bf2fe1a",
-  "size": 10803050,
+  "versionCode": 49,
+  "versionName": "1.15.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.15.0-8da7e4bb.apk",
+  "sha256": "8da7e4bb43e0eed2d57c6f197175ec349f78a8410d5a232afb2339af65a822c1",
+  "size": 10824107,
   "minSdk": 29,
   "publishedAt": "2026-12-15",
   "notes": {
     "zh": [
-      "修复电脑端配对更新后手机一直停在连接中或离线的问题：旧配对令牌失效时，会自动清除令牌并提示重新输入电脑状态页上的 6 位配对码。",
-      "公开 Early access 开始：官网新增 Android 与 Windows 电脑端下载页；Android 版可通过应用内更新升级。",
-      "首次打开新增简短使用指南，说明 PDF ↔ JPG、图片转 PDF、电脑互传、文件导入方式与通知权限；设置里随时可以再次查看。",
-      "新增「导出诊断」：只在这台手机上生成报告，包含应用版本、设备信息、最近转换记录与错误栈；可选择附带最近 Works 的文件名与路径。只有你主动分享时报告才会离开设备，不会自动上传。",
-      "Windows 电脑端 Paperfold PC 1.0.0 同步发布：独立安装、托盘常驻、开机自启，可在浏览器中选择共享文件夹、收件箱并查看配对码；安装包暂未签名，可能触发 SmartScreen 提示。"
+      "重做「电脑」页的寻找连接体验：用紧凑的纸间信号动效替代电脑与手机插画，连接步骤、配对页与在线状态更清楚；常见手机屏幕上，主要操作无需滚动即可看到。",
+      "统一电脑相关术语与说明：Paperfold PC、6 位配对码、收件箱、发送到电脑、保存到手机；补充配对失效、重新配对与空文件夹等场景的提示。",
+      "保留并完善旧配对失效后的恢复流程：Paperfold PC 配对变化时，纸间会自动提示重新输入 6 位配对码，无需清除应用数据。",
+      "同步校正中文、English 与 Español 中的作品/回收站与「电脑」页文案；将「保存到手机」作为统一操作名称，上传入口显示为「发送到电脑」。",
+      "配套 Paperfold PC 1.0.1：重做的 Paperfold PC 状态页新增连接步骤、故障排查与可见的卸载入口。Android 更新仍会校验 SHA-256、包名与签名。",
+      "包含 1.14.0 / 1.14.1 的全部内容：使用指南、导出诊断、公开下载页与 Paperfold PC 支持。"
     ],
     "es": [
-      "Corrige que el móvil se quede en «conectando» o sin conexión cuando cambia el emparejamiento del PC: si se rechaza el token anterior, se borra y la app pide el nuevo código de 6 dígitos de la página del PC.",
-      "Comienza el early access público: la web añade una página de descargas para Android y Windows; la versión Android se actualiza desde la propia app.",
-      "La primera apertura incluye una guía breve sobre PDF ↔ JPG, fotos a PDF, conexión con el PC, importación de archivos y permisos de notificaciones; puedes volver a verla desde Ajustes.",
-      "Nueva opción «Exportar diagnóstico»: genera un informe solo en este móvil con versión de la app, dispositivo, conversiones recientes y pilas de error; permite incluir nombres y rutas de los últimos registros de Works. El informe nunca se sube automáticamente y solo sale del dispositivo cuando tú decides compartirlo.",
-      "Se publica Paperfold PC 1.0.0 para Windows: instalación independiente, bandeja del sistema, inicio automático, y una página en el navegador para elegir carpetas compartidas y la bandeja de entrada y ver el código de emparejamiento. El instalador aún no está firmado y puede mostrar un aviso de SmartScreen."
+      "Nueva experiencia al buscar la conexión en la pestaña PC: una señal de papel compacta sustituye la ilustración de PC y móvil; los pasos, el emparejamiento y el estado en línea son más claros, y las acciones principales caben sin desplazamiento en pantallas habituales.",
+      "Terminología unificada en la pestaña PC: Paperfold PC, código de emparejamiento de 6 cifras, bandeja de entrada, Enviar al PC y Guardar en el móvil; se añaden avisos para emparejamiento caducado, volver a emparejar y carpetas vacías.",
+      "Se conserva y pule la recuperación tras un emparejamiento caducado: si el emparejamiento del PC cambia, Paperfold pide de nuevo el código de emparejamiento de 6 cifras sin borrar los datos de la app.",
+      "Se corrigen textos de Trabajos, papelera y pestaña PC en chino, English y español; «Guardar en el móvil» es el nombre común de la acción y el acceso de envío se muestra como «Enviar al PC».",
+      "Se publica Paperfold PC 1.0.1: la página de estado rediseñada añade pasos de conexión, solución de problemas y una entrada visible para desinstalar. Las actualizaciones de Android siguen verificando SHA-256, nombre del paquete y firma.",
+      "Incluye todo lo de 1.14.0 / 1.14.1: cómo funciona Paperfold, Exportar diagnóstico, página pública de descargas y compatibilidad con Paperfold PC."
     ],
     "en": [
-      "Fixes the phone staying stuck on connecting or offline after the PC pairing changed: when the old pairing token is rejected, the token is cleared and the app asks for the new 6-digit code shown on the PC status page.",
-      "Public early access begins: the website adds download pages for Android and Windows; the Android app can still update from inside the app.",
-      "The first launch now includes a short guide to PDF ↔ JPG, photos to PDF, PC transfer, importing files and notification permission; it can be reopened from Settings.",
-      "New “Export diagnostics”: a report generated only on this phone with the app version, device details, recent conversions and error stacks; you can optionally include titles and paths from the latest Works records. It leaves the device only when you choose to share it and is never uploaded automatically.",
-      "Paperfold PC 1.0.0 for Windows is available: a standalone installer, tray app with auto-start, and a browser page for choosing shared folders and the inbox and reading the pairing code. The installer is not signed yet and may show a SmartScreen warning."
+      "A rebuilt PC-tab search experience: a compact paper-signal animation replaces the computer-and-phone illustration; connection steps, pairing and online states are clearer, and the main actions fit without scrolling on common phone screens.",
+      "Unified PC terminology: Paperfold PC, 6-digit pairing code, inbox, Send to PC and Save to phone; added guidance for expired pairing, pairing again and empty folders.",
+      "Kept and refined recovery from an expired pairing: when the PC pairing changes, Paperfold asks for the 6-digit code again without clearing app data.",
+      "Corrected Works, Trash and PC-tab wording in Chinese, English and Español; “Save to phone” is the shared action label, and the upload affordance is shown as “Send to PC”.",
+      "Ships alongside Paperfold PC 1.0.1: its redesigned status page adds connection steps, troubleshooting and a visible uninstall entry. Android updates still verify SHA-256, package name and signature.",
+      "Includes everything from 1.14.0 / 1.14.1: How Paperfold works, Export diagnostics, the public download page and Paperfold PC support."
     ]
   }
 }

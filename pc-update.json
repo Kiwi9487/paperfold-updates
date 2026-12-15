@@ -1,23 +1,26 @@
 {
   "schema": 1,
-  "version": "1.0.0",
-  "installerUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-PC-Setup-1.0.0.exe",
-  "sha256": "04d323eb140170bf2f03f95df2b4350ba640b2a75cb49034700b5e1e40b3fe3f",
-  "size": 24953740,
+  "version": "1.0.1",
+  "installerUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-PC-Setup-1.0.1.exe",
+  "sha256": "7b76b3dd6ade3458dc8d489d38e999ceb525f9854f96b1fc220d7794ef03a6d7",
+  "size": 25003906,
   "minOs": "Windows 10/11 x64",
   "publishedAt": "2026-12-15",
   "notes": {
     "zh": [
-      "首个公开 Early access：独立安装、托盘常驻、开机自启；在浏览器中配对手机、选择共享文件夹与收件箱。",
-      "安装包暂未签名，首次运行可能出现 SmartScreen 提示；托盘中的更新检查会打开官网下载页。"
+      "重新设计的 Paperfold PC 状态页：连接与配对、共享文件夹与收件箱、这台电脑与数据、更新与卸载四章；提供首次连接步骤、故障排查和可见的卸载入口。",
+      "统一电脑相关用词；安装器会清理旧版桌面“配对码”快捷方式和旧启动项，不再生成这些文件。",
+      "覆盖升级保留配对码、共享文件夹与收件箱设置；卸载后重新安装或更换电脑才需要重新配对。"
     ],
     "es": [
-      "Primer early access público: instalación independiente, bandeja del sistema con inicio automático y página del navegador para emparejar, elegir carpetas compartidas y la bandeja de entrada.",
-      "El instalador aún no está firmado y SmartScreen puede avisar al abrirlo. La búsqueda de actualizaciones desde la bandeja abre la página de descargas."
+      "Página de estado de Paperfold PC rediseñada: cuatro capítulos (conexión y emparejamiento, carpetas compartidas y bandeja de entrada, este PC y datos, actualización y desinstalación), con primeros pasos, solución de problemas y una entrada visible para desinstalar.",
+      "Terminología de PC unificada; el instalador limpia el antiguo acceso directo de escritorio “código de emparejamiento” y las entradas de inicio antiguas, y ya no las crea.",
+      "Actualizar sobre la versión instalada conserva el código de emparejamiento, las carpetas compartidas y la bandeja de entrada; solo hay que volver a emparejar tras desinstalar y reinstalar o cambiar de PC."
     ],
     "en": [
-      "First public early access: standalone install, tray app with auto-start, and a browser page for pairing, shared folders and the inbox.",
-      "The installer is not signed yet and SmartScreen may warn on first launch. Update checks from the tray open the website download page."
+      "Redesigned Paperfold PC status page: four chapters (connection and pairing, shared folders and inbox, this PC and data, updates and uninstall), with first-connection steps, troubleshooting and a visible uninstall entry.",
+      "Unified PC terminology; the installer removes the old desktop “pairing code” shortcut and old startup entries, and no longer creates them.",
+      "Upgrading in place keeps the pairing code, shared folders and inbox settings; pairing is only needed again after uninstalling and reinstalling or moving to another PC."
     ]
   }
 }
