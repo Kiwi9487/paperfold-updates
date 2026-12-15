@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "installerUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-PC-Setup-1.0.0.exe",
+  "sha256": "04d323eb140170bf2f03f95df2b4350ba640b2a75cb49034700b5e1e40b3fe3f",
+  "size": 24953740,
+  "minOs": "Windows 10/11 x64",
+  "publishedAt": "2026-12-15",
+  "notes": {
+    "zh": [
+      "首个公开 Early access：独立安装、托盘常驻、开机自启；在浏览器中配对手机、选择共享文件夹与收件箱。",
+      "安装包暂未签名，首次运行可能出现 SmartScreen 提示；托盘中的更新检查会打开官网下载页。"
+    ],
+    "es": [
+      "Primer early access público: instalación independiente, bandeja del sistema con inicio automático y página del navegador para emparejar, elegir carpetas compartidas y la bandeja de entrada.",
+      "El instalador aún no está firmado y SmartScreen puede avisar al abrirlo. La búsqueda de actualizaciones desde la bandeja abre la página de descargas."
+    ],
+    "en": [
+      "First public early access: standalone install, tray app with auto-start, and a browser page for pairing, shared folders and the inbox.",
+      "The installer is not signed yet and SmartScreen may warn on first launch. Update checks from the tray open the website download page."
+    ]
+  }
+}

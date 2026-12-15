@@ -1,27 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 46,
-  "versionName": "1.13.2",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.13.2-74ff0b30.apk",
-  "sha256": "74ff0b3046011b38ed416e5665465eda638db398c773dfaaaf5e954f13f39e96",
-  "size": 10770214,
+  "versionCode": 47,
+  "versionName": "1.14.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.14.0-fca253f8.apk",
+  "sha256": "fca253f8508a7e8efe837a818ced82fc2cb09dd001f90cc8ff96223ebbf74ff2",
+  "size": 10802369,
   "minSdk": 29,
-  "publishedAt": "2026-12-14",
+  "publishedAt": "2026-12-15",
   "notes": {
     "zh": [
-      "电脑页的文件滚动区继续向下扩展：底部渐变与列表留白同步下移，导航栏不跟着上移，保留舒适间距。",
-      "电脑页固定连接卡片保持原结构，位置不变。",
-      "官网在现有设计上加入克制的高级动效：首屏手机微视差、滚动章节渐入、图标家族入境描边、导航当前章节高亮、CTA 光标柔光与更流畅的移动端菜单；支持减少动效与无脚本降级。"
+      "公开 Early access 开始：官网新增 Android 与 Windows 电脑端下载页；Android 版可通过应用内更新升级。",
+      "首次打开新增简短使用指南，说明 PDF ↔ JPG、图片转 PDF、电脑互传、文件导入方式与通知权限；设置里随时可以再次查看。",
+      "新增「导出诊断」：只在这台手机上生成报告，包含应用版本、设备信息、最近转换记录与错误栈；可选择附带最近 Works 的文件名与路径。只有你主动分享时报告才会离开设备，不会自动上传。",
+      "Windows 电脑端 Paperfold PC 1.0.0 同步发布：独立安装、托盘常驻、开机自启，可在浏览器中选择共享文件夹、收件箱并查看配对码；安装包暂未签名，可能触发 SmartScreen 提示。"
     ],
     "es": [
-      "La zona de desplazamiento de archivos de la página de PC se extiende más hacia abajo: el degradado inferior y el margen de la lista bajan juntos; la barra de navegación no se mueve y conserva una distancia cómoda.",
-      "La tarjeta fija de conexión de la página de PC mantiene su estructura y posición.",
-      "La web añade movimiento sobrio sobre el diseño actual: microparalaje de los móviles en portada, aparición al hacer scroll, trazado de los iconos al entrar, sección activa en la navegación, luz suave en el CTA y un menú móvil más fluido; respeta Reducir movimiento y funciona sin JavaScript."
+      "Comienza el early access público: la web añade una página de descargas para Android y Windows; la versión Android se actualiza desde la propia app.",
+      "La primera apertura incluye una guía breve sobre PDF ↔ JPG, fotos a PDF, conexión con el PC, importación de archivos y permisos de notificaciones; puedes volver a verla desde Ajustes.",
+      "Nueva opción «Exportar diagnóstico»: genera un informe solo en este móvil con versión de la app, dispositivo, conversiones recientes y pilas de error; permite incluir nombres y rutas de los últimos registros de Works. El informe nunca se sube automáticamente y solo sale del dispositivo cuando tú decides compartirlo.",
+      "Se publica Paperfold PC 1.0.0 para Windows: instalación independiente, bandeja del sistema, inicio automático, y una página en el navegador para elegir carpetas compartidas y la bandeja de entrada y ver el código de emparejamiento. El instalador aún no está firmado y puede mostrar un aviso de SmartScreen."
     ],
     "en": [
-      "The PC file list scroll area extends further down: the bottom gradient and list padding move together while the bottom navigation stays where it is with a comfortable gap.",
-      "The fixed connection card on the PC page keeps its structure and position.",
-      "The site adds restrained, premium motion to the existing design: subtle hero phone parallax, scroll-triggered entrances, icon-family strokes drawing on entry, active-section navigation, a pointer-following CTA glow and a smoother mobile menu; it respects Reduce Motion and degrades gracefully without JavaScript."
+      "Public early access begins: the website adds download pages for Android and Windows; the Android app can still update from inside the app.",
+      "The first launch now includes a short guide to PDF ↔ JPG, photos to PDF, PC transfer, importing files and notification permission; it can be reopened from Settings.",
+      "New “Export diagnostics”: a report generated only on this phone with the app version, device details, recent conversions and error stacks; you can optionally include titles and paths from the latest Works records. It leaves the device only when you choose to share it and is never uploaded automatically.",
+      "Paperfold PC 1.0.0 for Windows is available: a standalone installer, tray app with auto-start, and a browser page for choosing shared folders and the inbox and reading the pairing code. The installer is not signed yet and may show a SmartScreen warning."
     ]
   }
 }
