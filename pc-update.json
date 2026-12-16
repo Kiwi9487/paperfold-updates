@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "version": "1.0.1",
-  "installerUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-PC-Setup-1.0.1.exe",
-  "sha256": "7b76b3dd6ade3458dc8d489d38e999ceb525f9854f96b1fc220d7794ef03a6d7",
-  "size": 25003906,
+  "version": "1.0.2",
+  "installerUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-PC-Setup-1.0.2.exe",
+  "sha256": "fcf57dfab4d5d69d97cf9b1b6861f612de02c082a0513b1a6e84b84924cb981b",
+  "size": 25004426,
   "minOs": "Windows 10/11 x64",
-  "publishedAt": "2026-12-15",
+  "publishedAt": "2026-12-16",
   "notes": {
     "zh": [
-      "重新设计的 Paperfold PC 状态页：连接与配对、共享文件夹与收件箱、这台电脑与数据、更新与卸载四章；提供首次连接步骤、故障排查和可见的卸载入口。",
-      "统一电脑相关用词；安装器会清理旧版桌面“配对码”快捷方式和旧启动项，不再生成这些文件。",
-      "覆盖升级保留配对码、共享文件夹与收件箱设置；卸载后重新安装或更换电脑才需要重新配对。"
+      "重新整理 Paperfold PC 状态页：一次只显示一个主题（连接手机、文件与收件箱、这台电脑、更新与卸载），常用操作更直接，说明收进可展开的帮助里。",
+      "文案更贴近日常用语：默认界面少用专业词，技术细节收进「更多信息」；卸载入口保持在顶部和页脚，仍由 Windows 设置完成。",
+      "配对、共享文件夹与收件箱设置不变；直接运行新安装包升级会保留配对码、文件夹、收件箱和已配对手机，不用先卸载。"
     ],
     "es": [
-      "Página de estado de Paperfold PC rediseñada: cuatro capítulos (conexión y emparejamiento, carpetas compartidas y bandeja de entrada, este PC y datos, actualización y desinstalación), con primeros pasos, solución de problemas y una entrada visible para desinstalar.",
-      "Terminología de PC unificada; el instalador limpia el antiguo acceso directo de escritorio “código de emparejamiento” y las entradas de inicio antiguas, y ya no las crea.",
-      "Actualizar sobre la versión instalada conserva el código de emparejamiento, las carpetas compartidas y la bandeja de entrada; solo hay que volver a emparejar tras desinstalar y reinstalar o cambiar de PC."
+      "Página de estado de Paperfold PC reorganizada: un tema cada vez (conectar el móvil, archivos y bandeja de entrada, este PC, actualizar y desinstalar), con las acciones habituales más directas y las explicaciones dentro de ayudas desplegables.",
+      "Textos más cotidianos: la interfaz principal usa menos términos técnicos y los detalles quedan en «Más información»; la entrada para desinstalar sigue visible arriba y en el pie, y se completa desde Configuración de Windows.",
+      "El emparejamiento, las carpetas compartidas y la bandeja de entrada no cambian; ejecutar el instalador nuevo conserva el código de emparejamiento, las carpetas, la bandeja y los móviles emparejados, sin desinstalar antes."
     ],
     "en": [
-      "Redesigned Paperfold PC status page: four chapters (connection and pairing, shared folders and inbox, this PC and data, updates and uninstall), with first-connection steps, troubleshooting and a visible uninstall entry.",
-      "Unified PC terminology; the installer removes the old desktop “pairing code” shortcut and old startup entries, and no longer creates them.",
-      "Upgrading in place keeps the pairing code, shared folders and inbox settings; pairing is only needed again after uninstalling and reinstalling or moving to another PC."
+      "Reorganised Paperfold PC status page: one topic at a time (connect phone, files and inbox, this PC, updates and uninstall), with everyday actions up front and explanations tucked into expandable help.",
+      "Plainer wording: the main screen uses fewer technical terms and details sit under “More info”; uninstall stays visible in the tab bar and footer and still runs through Windows Settings.",
+      "Pairing, shared folders and inbox settings are unchanged; running the new installer keeps your pairing code, folders, inbox and paired phones — no need to uninstall first."
     ]
   }
 }
