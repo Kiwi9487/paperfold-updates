@@ -1,36 +1,42 @@
 {
   "schema": 1,
-  "versionCode": 49,
-  "versionName": "1.15.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.15.0-8da7e4bb.apk",
-  "sha256": "8da7e4bb43e0eed2d57c6f197175ec349f78a8410d5a232afb2339af65a822c1",
-  "size": 10824107,
+  "versionCode": 50,
+  "versionName": "1.16.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.16.0-328f6a96.apk",
+  "sha256": "328f6a96ba5fa681344c43d993312e2331b9e7d0c192a89da2d30c55c7759f3e",
+  "size": 10858776,
   "minSdk": 29,
-  "publishedAt": "2026-12-15",
+  "publishedAt": "2026-12-17",
   "notes": {
     "zh": [
-      "重做「电脑」页的寻找连接体验：用紧凑的纸间信号动效替代电脑与手机插画，连接步骤、配对页与在线状态更清楚；常见手机屏幕上，主要操作无需滚动即可看到。",
-      "统一电脑相关术语与说明：Paperfold PC、6 位配对码、收件箱、发送到电脑、保存到手机；补充配对失效、重新配对与空文件夹等场景的提示。",
-      "保留并完善旧配对失效后的恢复流程：Paperfold PC 配对变化时，纸间会自动提示重新输入 6 位配对码，无需清除应用数据。",
-      "同步校正中文、English 与 Español 中的作品/回收站与「电脑」页文案；将「保存到手机」作为统一操作名称，上传入口显示为「发送到电脑」。",
-      "配套 Paperfold PC 1.0.1：重做的 Paperfold PC 状态页新增连接步骤、故障排查与可见的卸载入口。Android 更新仍会校验 SHA-256、包名与签名。",
-      "包含 1.14.0 / 1.14.1 的全部内容：使用指南、导出诊断、公开下载页与 Paperfold PC 支持。"
+      "转换完成更从容：进度圆环先走满到 100%，写着「整叠已经折好」，进度纸再轻轻掀开；结果页的印章随后落下、对勾画出，彩纸照旧。设置页不再在中间一闪而过。",
+      "全应用统一动效节奏：页面切换、底栏、弹窗与列表增删共用一套时长与弹性；底栏的选中标记会平滑滑到新标签。",
+      "作品页更顺手：增删与恢复时卡片平滑让位，作品数量滚动变化；「⋯」菜单从按钮处展开；回收站确认按钮写明「移入回收站」；底部提示条不再挡住卡片。",
+      "首页与结果页的内容按顺序轻轻浮现；PDF 转 JPG 的页面缩略图淡入加载。",
+      "触感更细：轻点、选择与完成改用系统内置的清脆触感，完成时一轻一重两下。",
+      "减少动效：除了应用内开关，现在也会跟随系统的「移除动画」设置；开启后只保留短暂的淡入淡出。",
+      "停止转换时，进度纸显示「正在停止」并清理临时文件，不再像是还在转换。",
+      "包含 1.15.0 的全部内容。"
     ],
     "es": [
-      "Nueva experiencia al buscar la conexión en la pestaña PC: una señal de papel compacta sustituye la ilustración de PC y móvil; los pasos, el emparejamiento y el estado en línea son más claros, y las acciones principales caben sin desplazamiento en pantallas habituales.",
-      "Terminología unificada en la pestaña PC: Paperfold PC, código de emparejamiento de 6 cifras, bandeja de entrada, Enviar al PC y Guardar en el móvil; se añaden avisos para emparejamiento caducado, volver a emparejar y carpetas vacías.",
-      "Se conserva y pule la recuperación tras un emparejamiento caducado: si el emparejamiento del PC cambia, Paperfold pide de nuevo el código de emparejamiento de 6 cifras sin borrar los datos de la app.",
-      "Se corrigen textos de Trabajos, papelera y pestaña PC en chino, English y español; «Guardar en el móvil» es el nombre común de la acción y el acceso de envío se muestra como «Enviar al PC».",
-      "Se publica Paperfold PC 1.0.1: la página de estado rediseñada añade pasos de conexión, solución de problemas y una entrada visible para desinstalar. Las actualizaciones de Android siguen verificando SHA-256, nombre del paquete y firma.",
-      "Incluye todo lo de 1.14.0 / 1.14.1: cómo funciona Paperfold, Exportar diagnóstico, página pública de descargas y compatibilidad con Paperfold PC."
+      "Un final más sereno: el anillo de progreso llega al 100 % con «Todo plegado y listo», la hoja de progreso se levanta con suavidad y después el sello cae sobre la página de resultado y se dibuja la marca; el confeti sigue ahí. La pantalla de ajustes ya no asoma en medio.",
+      "Un mismo ritmo de movimiento en toda la app: cambios de pantalla, barra inferior, diálogos y listas comparten duraciones y elasticidad; la marca de la barra inferior se desliza hasta la nueva pestaña.",
+      "Trabajos más cómodo: las tarjetas se apartan con suavidad al añadir, borrar o recuperar; el número de trabajos cambia rodando; el menú «⋯» se abre desde su botón; el botón de confirmación dice «Mover a la papelera»; los avisos inferiores ya no tapan las tarjetas.",
+      "El contenido de Inicio y de la página de resultado aparece en orden y con suavidad; las miniaturas de PDF → JPG se cargan con un fundido.",
+      "Vibración más fina: toques, selecciones y finales usan las vibraciones nítidas del sistema; al terminar, dos toques, uno suave y otro firme.",
+      "Reducir movimiento: además del ajuste de la app, ahora también sigue la opción del sistema «Quitar animaciones»; con ella solo quedan fundidos breves.",
+      "Al detener una conversión, la hoja de progreso muestra «Deteniendo» mientras borra los archivos temporales, en lugar de parecer que sigue convirtiendo.",
+      "Incluye todo lo de 1.15.0."
     ],
     "en": [
-      "A rebuilt PC-tab search experience: a compact paper-signal animation replaces the computer-and-phone illustration; connection steps, pairing and online states are clearer, and the main actions fit without scrolling on common phone screens.",
-      "Unified PC terminology: Paperfold PC, 6-digit pairing code, inbox, Send to PC and Save to phone; added guidance for expired pairing, pairing again and empty folders.",
-      "Kept and refined recovery from an expired pairing: when the PC pairing changes, Paperfold asks for the 6-digit code again without clearing app data.",
-      "Corrected Works, Trash and PC-tab wording in Chinese, English and Español; “Save to phone” is the shared action label, and the upload affordance is shown as “Send to PC”.",
-      "Ships alongside Paperfold PC 1.0.1: its redesigned status page adds connection steps, troubleshooting and a visible uninstall entry. Android updates still verify SHA-256, package name and signature.",
-      "Includes everything from 1.14.0 / 1.14.1: How Paperfold works, Export diagnostics, the public download page and Paperfold PC support."
+      "A calmer finish: the progress ring closes to 100 % with “All folded and ready”, the progress sheet lifts away, then the seal lands on the result page and its tick is drawn; the confetti stays. The settings screen no longer flashes in between.",
+      "One motion rhythm across the app: screen changes, the bottom bar, dialogs and list changes share the same timings and spring; the bottom bar’s marker now glides to the new tab.",
+      "Works feels smoother: cards make room gently when items are added, removed or restored; the Works count rolls; the “⋯” menu opens from its button; the confirm button says “Move to Trash”; messages at the bottom no longer cover cards.",
+      "Home and result pages settle in, one row after another; PDF → JPG page thumbnails fade in.",
+      "Finer haptics: taps, selections and finishes use the system’s crisp built-in effects, with a light-then-firm double tap when a job is done.",
+      "Reduce motion: besides the in-app switch, Paperfold now also follows the system “Remove animations” setting; only short fades remain.",
+      "When you stop a conversion, the progress sheet says “Stopping” while it clears temporary files, instead of looking as if it were still converting.",
+      "Includes everything from 1.15.0."
     ]
   }
 }
