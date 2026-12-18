@@ -1,42 +1,48 @@
 {
   "schema": 1,
-  "versionCode": 50,
-  "versionName": "1.16.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.16.0-328f6a96.apk",
-  "sha256": "328f6a96ba5fa681344c43d993312e2331b9e7d0c192a89da2d30c55c7759f3e",
-  "size": 10858776,
+  "versionCode": 51,
+  "versionName": "1.17.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.17.0-fbb3107a.apk",
+  "sha256": "fbb3107aea99247af31673c918e712c708941423b74dfc1d5f361022319a67ee",
+  "size": 11481390,
   "minSdk": 29,
-  "publishedAt": "2026-12-17",
+  "publishedAt": "2026-12-18",
   "notes": {
     "zh": [
-      "转换完成更从容：进度圆环先走满到 100%，写着「整叠已经折好」，进度纸再轻轻掀开；结果页的印章随后落下、对勾画出，彩纸照旧。设置页不再在中间一闪而过。",
-      "全应用统一动效节奏：页面切换、底栏、弹窗与列表增删共用一套时长与弹性；底栏的选中标记会平滑滑到新标签。",
-      "作品页更顺手：增删与恢复时卡片平滑让位，作品数量滚动变化；「⋯」菜单从按钮处展开；回收站确认按钮写明「移入回收站」；底部提示条不再挡住卡片。",
-      "首页与结果页的内容按顺序轻轻浮现；PDF 转 JPG 的页面缩略图淡入加载。",
-      "触感更细：轻点、选择与完成改用系统内置的清脆触感，完成时一轻一重两下。",
-      "减少动效：除了应用内开关，现在也会跟随系统的「移除动画」设置；开启后只保留短暂的淡入淡出。",
-      "停止转换时，进度纸显示「正在停止」并清理临时文件，不再像是还在转换。",
-      "包含 1.15.0 的全部内容。"
+      "新增 EPUB 转 PDF：在首页把电子书离线装订成 PDF。保留封面，目录变成书签，自带页码和页眉；可选 A5、A4、Letter 和三种页边距。",
+      "排版向专业书籍看齐：整段最优断行、按词典断词、标点悬挂、脚注排在页脚、章节按书籍规矩分页。固定版式的书保留原本的页面大小；带版权保护（DRM）的书会说明原因，不会硬转。",
+      "长按应用图标的快捷方式修好了：跟随应用内语言，换上新的纸间风格图标。",
+      "桌面小部件能正常添加；如果 HyperOS 的「桌面快捷方式」权限没开，会提示去哪里打开。新增小部件「最近作品」，在桌面就能看到最近三份作品和电脑是否在线。",
+      "在其它应用里打开 PDF 时，「打开方式」里可以选纸间。",
+      "分享菜单新增「发到电脑」：电脑暂时不在线也没关系，文件会先排队，连上 Paperfold PC 后自动送达。",
+      "状态栏实时进度：转换和发到电脑时，进度显示在状态栏里，不用开着纸间也能看到；可以在设置里开关。",
+      "切换页面和标签更顺：旧页先退、新页随后进来，不再有两页叠在一起的残影；刚安装或更新后的头几次使用也更流畅。",
+      "PDF 密码框改用密码键盘，输入法不会联想或记住你输入的密码。",
+      "包含 1.16.0 的全部内容。"
     ],
     "es": [
-      "Un final más sereno: el anillo de progreso llega al 100 % con «Todo plegado y listo», la hoja de progreso se levanta con suavidad y después el sello cae sobre la página de resultado y se dibuja la marca; el confeti sigue ahí. La pantalla de ajustes ya no asoma en medio.",
-      "Un mismo ritmo de movimiento en toda la app: cambios de pantalla, barra inferior, diálogos y listas comparten duraciones y elasticidad; la marca de la barra inferior se desliza hasta la nueva pestaña.",
-      "Trabajos más cómodo: las tarjetas se apartan con suavidad al añadir, borrar o recuperar; el número de trabajos cambia rodando; el menú «⋯» se abre desde su botón; el botón de confirmación dice «Mover a la papelera»; los avisos inferiores ya no tapan las tarjetas.",
-      "El contenido de Inicio y de la página de resultado aparece en orden y con suavidad; las miniaturas de PDF → JPG se cargan con un fundido.",
-      "Vibración más fina: toques, selecciones y finales usan las vibraciones nítidas del sistema; al terminar, dos toques, uno suave y otro firme.",
-      "Reducir movimiento: además del ajuste de la app, ahora también sigue la opción del sistema «Quitar animaciones»; con ella solo quedan fundidos breves.",
-      "Al detener una conversión, la hoja de progreso muestra «Deteniendo» mientras borra los archivos temporales, en lugar de parecer que sigue convirtiendo.",
-      "Incluye todo lo de 1.15.0."
+      "Nuevo: de EPUB a PDF. Desde Inicio, convierte un libro digital en PDF sin conexión, con su portada, el índice como marcadores, números de página y encabezados; elige A5, A4 o Carta y tres márgenes.",
+      "Composición de libro: cortes de línea óptimos por párrafo, separación silábica con diccionario, puntuación colgante, notas al pie de página y saltos de página como en un libro impreso. Los libros de diseño fijo conservan su tamaño de página; los protegidos con DRM se rechazan explicando el motivo.",
+      "Los accesos directos al mantener pulsado el icono vuelven a funcionar, siguen el idioma de la app y estrenan iconos con el estilo de Paperfold.",
+      "El widget de la pantalla de inicio se añade sin problemas; si en HyperOS falta el permiso de accesos directos, la app indica dónde activarlo. Nuevo widget «Recientes»: tus tres últimos trabajos y si el PC está conectado, en la pantalla de inicio.",
+      "Al abrir un PDF desde otra app, Paperfold aparece en «Abrir con».",
+      "Nuevo «Enviar al PC» en el menú de compartir: si el PC no está conectado, los archivos esperan en cola y llegan solos cuando Paperfold PC vuelve a estar disponible.",
+      "Progreso en la barra de estado: al convertir o enviar al PC, el progreso se ve en la barra de estado sin abrir la app; se activa o desactiva en Ajustes.",
+      "Cambiar de pantalla y de pestaña es más fluido: la página anterior sale antes de que entre la nueva, sin dos páginas superpuestas; los primeros usos tras instalar o actualizar también van más suaves.",
+      "El campo de contraseña de PDF usa un teclado de contraseña: el teclado no sugiere ni recuerda lo que escribes.",
+      "Incluye todo lo de 1.16.0."
     ],
     "en": [
-      "A calmer finish: the progress ring closes to 100 % with “All folded and ready”, the progress sheet lifts away, then the seal lands on the result page and its tick is drawn; the confetti stays. The settings screen no longer flashes in between.",
-      "One motion rhythm across the app: screen changes, the bottom bar, dialogs and list changes share the same timings and spring; the bottom bar’s marker now glides to the new tab.",
-      "Works feels smoother: cards make room gently when items are added, removed or restored; the Works count rolls; the “⋯” menu opens from its button; the confirm button says “Move to Trash”; messages at the bottom no longer cover cards.",
-      "Home and result pages settle in, one row after another; PDF → JPG page thumbnails fade in.",
-      "Finer haptics: taps, selections and finishes use the system’s crisp built-in effects, with a light-then-firm double tap when a job is done.",
-      "Reduce motion: besides the in-app switch, Paperfold now also follows the system “Remove animations” setting; only short fades remain.",
-      "When you stop a conversion, the progress sheet says “Stopping” while it clears temporary files, instead of looking as if it were still converting.",
-      "Includes everything from 1.15.0."
+      "New: EPUB to PDF. From Home, bind an e-book into a PDF offline, with its cover, the contents as bookmarks, page numbers and running heads; choose A5, A4 or Letter and three margins.",
+      "Book-quality typesetting: optimal line breaks across each paragraph, dictionary hyphenation, hanging punctuation, footnotes at the foot of the page and page breaks the way printed books handle them. Fixed-layout books keep their own page size; DRM-protected books are declined with an explanation.",
+      "Long-press shortcuts on the app icon work again, follow the in-app language and have new Paperfold-style icons.",
+      "The home-screen widget now adds reliably; if HyperOS blocks home-screen shortcuts, Paperfold shows where to allow them. New Recent works widget: your last three works and whether your PC is online, right on the home screen.",
+      "When you open a PDF from another app, Paperfold is offered under “Open with”.",
+      "New “Send to PC” in the share menu: if the PC is offline, files wait in a queue and arrive on their own once Paperfold PC is back.",
+      "Live progress in the status bar: while converting or sending to your PC, progress shows in the status bar without keeping Paperfold open; turn it on or off in Settings.",
+      "Smoother screen and tab changes: the old page leaves before the new one arrives, so two pages never overlap; the first few uses after installing or updating are smoother too.",
+      "The PDF password field uses a password keyboard, so your keyboard won’t suggest or remember what you type.",
+      "Includes everything from 1.16.0."
     ]
   }
 }
