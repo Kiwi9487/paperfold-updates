@@ -1,48 +1,36 @@
 {
   "schema": 1,
-  "versionCode": 51,
-  "versionName": "1.17.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.17.0-fbb3107a.apk",
-  "sha256": "fbb3107aea99247af31673c918e712c708941423b74dfc1d5f361022319a67ee",
-  "size": 11481390,
+  "versionCode": 52,
+  "versionName": "1.18.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.18.0-b68798c3.apk",
+  "sha256": "b68798c3e5520100a327299244725c12bbcdb6eadbd038d9b23952a0a08e2bdc",
+  "size": 11880112,
   "minSdk": 29,
-  "publishedAt": "2026-12-18",
+  "publishedAt": "2026-12-19",
   "notes": {
     "zh": [
-      "新增 EPUB 转 PDF：在首页把电子书离线装订成 PDF。保留封面，目录变成书签，自带页码和页眉；可选 A5、A4、Letter 和三种页边距。",
-      "排版向专业书籍看齐：整段最优断行、按词典断词、标点悬挂、脚注排在页脚、章节按书籍规矩分页。固定版式的书保留原本的页面大小；带版权保护（DRM）的书会说明原因，不会硬转。",
-      "长按应用图标的快捷方式修好了：跟随应用内语言，换上新的纸间风格图标。",
-      "桌面小部件能正常添加；如果 HyperOS 的「桌面快捷方式」权限没开，会提示去哪里打开。新增小部件「最近作品」，在桌面就能看到最近三份作品和电脑是否在线。",
-      "在其它应用里打开 PDF 时，「打开方式」里可以选纸间。",
-      "分享菜单新增「发到电脑」：电脑暂时不在线也没关系，文件会先排队，连上 Paperfold PC 后自动送达。",
-      "状态栏实时进度：转换和发到电脑时，进度显示在状态栏里，不用开着纸间也能看到；可以在设置里开关。",
-      "切换页面和标签更顺：旧页先退、新页随后进来，不再有两页叠在一起的残影；刚安装或更新后的头几次使用也更流畅。",
-      "PDF 密码框改用密码键盘，输入法不会联想或记住你输入的密码。",
-      "包含 1.16.0 的全部内容。"
+      "新增 PDF 转 EPUB：在首页把 PDF 排成电子书。文字可以重排成可调字号、可搜索、带章节与目录的 EPUB；也可以保留原页（约 150 DPI），适合扫描件和复杂版式。封面与插图、加密 PDF 密码都支持，整本书只在本机处理，结果保存在 Download/纸间。",
+      "首页电子书区块重做：EPUB → PDF 与 PDF → EPUB 收进同一张卡片；书本翻页动画更细，纸页会抬起、卷曲、落下，带阴影、光边和书签；开启减少动效时保持静止。",
+      "压缩卡片插画升级：纸叠在压板下轻轻收拢，保留「体积小了，清晰还在」的意象。",
+      "「电脑」页更利落：标题、连接状态、显示器插画与搜索/发送收进一张紧凑卡片；在常见手机屏幕上，最近文件列表能多显示几行。配对、连接中与离线状态保持原样。",
+      "EPUB 转 PDF 的中文排版继续向书籍看齐：行首的全角括号与行尾标点会悬挂到版心边缘，不再留下半字空白；标点挤压、中英混排间距与其他排版规则保持不变。",
+      "作品页新增「电子书」筛选：PDF → EPUB 的作品以书封展示，可直接用阅读器打开或分享；菜单、回收站与数量统计一并适配。"
     ],
     "es": [
-      "Nuevo: de EPUB a PDF. Desde Inicio, convierte un libro digital en PDF sin conexión, con su portada, el índice como marcadores, números de página y encabezados; elige A5, A4 o Carta y tres márgenes.",
-      "Composición de libro: cortes de línea óptimos por párrafo, separación silábica con diccionario, puntuación colgante, notas al pie de página y saltos de página como en un libro impreso. Los libros de diseño fijo conservan su tamaño de página; los protegidos con DRM se rechazan explicando el motivo.",
-      "Los accesos directos al mantener pulsado el icono vuelven a funcionar, siguen el idioma de la app y estrenan iconos con el estilo de Paperfold.",
-      "El widget de la pantalla de inicio se añade sin problemas; si en HyperOS falta el permiso de accesos directos, la app indica dónde activarlo. Nuevo widget «Recientes»: tus tres últimos trabajos y si el PC está conectado, en la pantalla de inicio.",
-      "Al abrir un PDF desde otra app, Paperfold aparece en «Abrir con».",
-      "Nuevo «Enviar al PC» en el menú de compartir: si el PC no está conectado, los archivos esperan en cola y llegan solos cuando Paperfold PC vuelve a estar disponible.",
-      "Progreso en la barra de estado: al convertir o enviar al PC, el progreso se ve en la barra de estado sin abrir la app; se activa o desactiva en Ajustes.",
-      "Cambiar de pantalla y de pestaña es más fluido: la página anterior sale antes de que entre la nueva, sin dos páginas superpuestas; los primeros usos tras instalar o actualizar también van más suaves.",
-      "El campo de contraseña de PDF usa un teclado de contraseña: el teclado no sugiere ni recuerda lo que escribes.",
-      "Incluye todo lo de 1.16.0."
+      "Nuevo: PDF a EPUB. Desde Inicio, convierte un PDF en libro digital: el texto se refluye en un EPUB con capítulos, índice, imágenes y tamaño ajustable, o se conservan las páginas tal cual (unos 150 ppp), ideal para escaneos y diseños complejos. Admite portada, imágenes y PDF cifrados con contraseña; todo ocurre en el móvil y el resultado se guarda en Download/Paperfold.",
+      "La sección de libros de Inicio se ha rehecho: EPUB → PDF y PDF → EPUB comparten una sola tarjeta; la página del libro se levanta, se curva y cae con sombras, brillo y marcador; con movimiento reducido queda quieta.",
+      "Nueva ilustración de compresión: las hojas se ordenan bajo la prensa, con la misma idea de «menos peso, la misma claridad».",
+      "Pestaña PC más ligera: título, estado de conexión, ilustración del monitor y búsqueda/envío caben en una tarjeta compacta; en pantallas habituales se ven más archivos recientes de una vez. Emparejamiento, conexión y modo sin conexión siguen igual.",
+      "La composición china de EPUB a PDF se acerca más al libro impreso: los paréntesis full-width al inicio de línea y la puntuación al final se cuelgan del margen sin dejar medio carácter en blanco; el recorte de puntuación, el espaciado chino-latino y el resto de reglas no cambian.",
+      "Trabajos estrena el filtro «Libros»: las obras PDF → EPUB se muestran como libro y se abren o comparten desde el lector; menú, papelera y recuentos se adaptan."
     ],
     "en": [
-      "New: EPUB to PDF. From Home, bind an e-book into a PDF offline, with its cover, the contents as bookmarks, page numbers and running heads; choose A5, A4 or Letter and three margins.",
-      "Book-quality typesetting: optimal line breaks across each paragraph, dictionary hyphenation, hanging punctuation, footnotes at the foot of the page and page breaks the way printed books handle them. Fixed-layout books keep their own page size; DRM-protected books are declined with an explanation.",
-      "Long-press shortcuts on the app icon work again, follow the in-app language and have new Paperfold-style icons.",
-      "The home-screen widget now adds reliably; if HyperOS blocks home-screen shortcuts, Paperfold shows where to allow them. New Recent works widget: your last three works and whether your PC is online, right on the home screen.",
-      "When you open a PDF from another app, Paperfold is offered under “Open with”.",
-      "New “Send to PC” in the share menu: if the PC is offline, files wait in a queue and arrive on their own once Paperfold PC is back.",
-      "Live progress in the status bar: while converting or sending to your PC, progress shows in the status bar without keeping Paperfold open; turn it on or off in Settings.",
-      "Smoother screen and tab changes: the old page leaves before the new one arrives, so two pages never overlap; the first few uses after installing or updating are smoother too.",
-      "The PDF password field uses a password keyboard, so your keyboard won’t suggest or remember what you type.",
-      "Includes everything from 1.16.0."
+      "New: PDF to EPUB. From Home, turn a PDF into an e-book: reflow its text into a searchable EPUB with chapters, contents, pictures and resizable type, or keep every page as it was (about 150 dpi), ideal for scans and complex layouts. Covers, pictures and passwords for encrypted PDFs are supported; everything happens on the phone and the result is saved to Downloads/Paperfold.",
+      "The Home e-book section is now one card for EPUB → PDF and PDF → EPUB. The book’s page lifts, curls and falls with shading, a light edge and a ribbon; reduced motion keeps it still.",
+      "A new compression illustration: sheets settle under the press, keeping the same “less weight, same clarity” idea.",
+      "A lighter PC tab: title, connection state, monitor illustration and search/send now share one compact card, so more recent files fit on screen; pairing, connecting and offline states are unchanged.",
+      "Chinese typesetting in EPUB to PDF moves closer to a printed book: full-width opening brackets at the start of a line and closing punctuation at the end now hang out to the text edge instead of leaving half a character blank; punctuation trimming, CJK–Latin spacing and the other typesetting rules are unchanged.",
+      "Works gains an E-books filter: PDF → EPUB works appear as books and open or share straight to a reader; menus, Trash and counts follow."
     ]
   }
 }
