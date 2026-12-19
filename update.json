@@ -1,33 +1,36 @@
 {
   "schema": 1,
-  "versionCode": 55,
-  "versionName": "1.19.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.19.0-09959292.apk",
-  "sha256": "099592923ba9d88d161f99e55e0b6fb3028ffdf92596f1fd86c2f3658523bf17",
-  "size": 11955856,
+  "versionCode": 56,
+  "versionName": "1.20.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.20.0-91fe20cf.apk",
+  "sha256": "91fe20cfcc472959b93d54e2702a31dc5234c5da031f123b855de76c4f5c0562",
+  "size": 12804039,
   "minSdk": 29,
   "publishedAt": "2026-12-19",
   "notes": {
     "zh": [
-      "JPG → PDF 新增可选的「打开密码」：在「排版设置」最下方打开开关，输入并确认 4–32 位密码，就能在装订照片成 PDF 时顺手加一把锁。不开启时，JPG → PDF 与以前完全一样；首页不再单独设「PDF 加密」入口。",
-      "打开这份 PDF 时需要输入密码；打印、复制和编辑权限不受限制。原图不会被改动，加密后的 PDF 保存到下载目录（中文为 Download/纸间，英文为 Download/Paperfold），文件名会带「（已加密） / (locked) / (protegido)」标记。",
-      "密码只在本机使用，不上传、不保存，也不会写进队列草稿；如果 App 在后台任务完成前被系统结束，带密码的排队任务会被丢弃，而不会悄悄生成一份没有密码的 PDF。忘记密码无法找回，请自己记牢。",
-      "作品页与结果页会显示锁标记和「已设打开密码」；删除、恢复与永久删除仍按既有回收站流程处理，恢复后的带密码 PDF 仍需原密码才能打开。",
-      "「带密码的 PDF」仍支持在 PDF → JPG、压缩与 PDF → EPUB 中解锁本来就带密码的文件；官网 FAQ 与说明已同步更新。"
+      "EPUB → PDF 现在会离线排版数学公式：TeX 源码、$...$ / \\(...\\) / \\[...\\] 定界符、带 TeX 注释的 MathML，以及纯 MathML，都用 MathJax 3.2.2 的 TeX 排版引擎和 Computer Modern 矢量字形排成清晰公式；不需要联网，也不依赖手机里装了什么字体。",
+      "矩阵、分段函数、对齐推导、分式、根式、积分、求和、上下标与 AMS 编号按 TeX 规则排版；同一章里可在公式中使用 \\label / \\eqref 做自动编号与交叉引用。过宽的公式会等比缩小到版心内，整条公式不会被拆到两页；正文与脚注里的公式一起参与分页。",
+      "正文仍可搜索、复制；每道公式还带一层不可见的 TeX 源码文字，搜索或复制整页时能拿到对应的 TeX（纯 MathML 没有 TeX 源时用可读的符号文本代替）。",
+      "没有公式的章节不会加载数学引擎，排版结果与 1.19.0 逐像素一致；固定版式、竖排书籍和 PDF → EPUB 等其他功能不受影响。",
+      "这是 TeX 质量的公式排版，不是一整套 LaTeX 出版流程：过长的公式不会被自动拆成多行；跨章节的 \\label / \\eqref 不解析；排版损坏的 MathML 会显示 MathJax 的错误标记，但不会中断整章；公式密集的段落会改为左对齐，避免为撑满行宽而把字距拉得支离破碎。",
+      "离线排版所需的 MathJax 资源与许可证已随安装包提供，下载体积会比 1.19.0 略大；所有计算仍只发生在手机上。"
     ],
     "es": [
-      "JPG → PDF añade una «contraseña de apertura» opcional: abre el interruptor al final de «Ajustes de página», escribe y confirma una contraseña de 4–32 caracteres y el PDF que encuadernas con tus fotos quedará protegido. Si no lo activas, JPG → PDF funciona igual que antes; ya no hay una entrada independiente de «cifrar PDF» en la pantalla de inicio.",
-      "Para abrir ese PDF hará falta la contraseña; imprimir, copiar y editar siguen permitidos. Las fotos originales no se tocan y el PDF cifrado se guarda en la carpeta de descargas (Download/Paperfold), con el sufijo «(protegido)» en el nombre.",
-      "La contraseña se usa solo en el móvil: no se sube, no se guarda y no se escribe en los borradores de la cola. Si la app se cierra antes de completar la tarea en segundo plano, la tarea con contraseña se descarta en lugar de generar en silencio un PDF sin protección. Si olvidas la contraseña, no se puede recuperar.",
-      "Trabajos y la pantalla de resultado muestran el candado y «contraseña de apertura»; borrar, restaurar y eliminar definitivamente siguen el flujo de la papelera, y un PDF restaurado sigue pidiendo su contraseña.",
-      "«PDF con contraseña» sigue funcionando para abrir archivos que ya la tenían en PDF → JPG, Comprimir y PDF → EPUB; la web y sus preguntas frecuentes se han actualizado."
+      "EPUB → PDF ya compone las fórmulas matemáticas sin conexión: código TeX, delimitadores $...$ / \\(...\\) / \\[...\\], MathML con anotación TeX y MathML puro se componen con el motor TeX de MathJax 3.2.2 y glifos vectoriales Computer Modern, sin red y sin depender de fuentes instaladas en el móvil.",
+      "Matrices, funciones a trozos, desarrollos alineados, fracciones, raíces, integrales, sumatorias, subíndices y superíndices, y la numeración AMS siguen las reglas de TeX; dentro de un capítulo, \\label y \\eqref funcionan en las fórmulas. Las fórmulas demasiado anchas se reducen para caber en la caja de texto, una fórmula destacada nunca se parte entre páginas y las fórmulas del texto y de las notas al pie participan en la paginación.",
+      "El texto sigue siendo buscable y copiable; cada fórmula lleva además una capa invisible con su código TeX, de modo que al buscar o copiar la página se obtiene el TeX correspondiente (si un MathML no trae TeX, se usa texto legible con los símbolos).",
+      "Los capítulos sin fórmulas no cargan el motor matemático y se paginan exactamente igual que en 1.19.0; los libros de maquetación fija, los verticales y PDF → EPUB no cambian.",
+      "Esto es composición de fórmulas con calidad TeX, no un flujo editorial LaTeX completo: las fórmulas destacadas no se parten automáticamente en varias líneas; \\label y \\eqref no se resuelven entre capítulos; un MathML mal formado muestra la marca de error de MathJax sin detener el capítulo; los párrafos con muchas fórmulas se alinean a la izquierda para que la justificación no abra huecos enormes.",
+      "Los recursos de MathJax y su licencia viajan en la instalación, así que la descarga es algo más grande que la de 1.19.0; todo el cálculo sigue ocurriendo en el móvil."
     ],
     "en": [
-      "JPG → PDF now offers an optional open password: switch it on at the bottom of Page settings, enter and confirm a 4–32 character password, and the PDF you bind from photos is locked as it is created. Leave it off and JPG → PDF works exactly as before; there is no separate “encrypt PDF” entry on Home.",
-      "Opening that PDF requires the password; printing, copying and editing stay allowed. Your original photos are untouched, and the encrypted PDF is saved to Downloads (Download/Paperfold), with “(locked)” added to its file name.",
-      "The password is used on the phone only: it is never uploaded, saved, or written to queue drafts. If the app is closed before a background job finishes, a queued password job is discarded instead of silently producing an unprotected PDF. A forgotten password cannot be recovered.",
-      "Works and the result screen show a lock and “open password set”; delete, restore and permanent delete keep using the existing Trash flow, and a restored locked PDF still needs its password.",
-      "Password-protected PDFs can still be opened in PDF → JPG, Compress and PDF → EPUB; the website and its FAQ now describe the optional JPG → PDF password."
+      "EPUB → PDF now typesets mathematics offline: TeX source, $...$ / \\(...\\) / \\[...\\] delimiters, MathML with a TeX annotation and plain MathML are all set with MathJax 3.2.2's TeX engine and Computer Modern vector glyphs — no network and no fonts needed on the phone.",
+      "Matrices, cases, aligned derivations, fractions, radicals, integrals, sums, sub- and superscripts and AMS numbering follow TeX rules; within a chapter, \\label and \\eqref work in formulas. Over-wide formulas scale down to the measure instead of being clipped, a display formula never splits across pages, and formulas in prose and footnotes take part in pagination.",
+      "Body text stays searchable and copyable; every formula also carries an invisible TeX-source text layer, so searching or copying a page can recover the TeX (MathML without TeX falls back to readable symbol text).",
+      "Chapters without formulas never load the math engine and paginate pixel-identically to 1.19.0; fixed-layout and vertical books, and PDF → EPUB, are unchanged.",
+      "This is TeX-quality formula setting, not a full LaTeX publishing pipeline: display formulas are not broken across lines automatically; \\label / \\eqref do not resolve across chapters; badly malformed MathML shows MathJax's error mark without stopping the chapter; formula-dense paragraphs are set ragged-right so justification cannot tear the line apart.",
+      "The offline MathJax assets and their licence travel inside the APK, so the download is a little larger than 1.19.0; all computation still happens on the phone."
     ]
   }
 }
