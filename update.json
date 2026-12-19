@@ -1,36 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 52,
-  "versionName": "1.18.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.18.0-c47b8ce0.apk",
-  "sha256": "c47b8ce0999dfa995f3b4e86f53c52a827066c9e5640e2a1e2e1e02ff6df82b2",
-  "size": 11880428,
+  "versionCode": 53,
+  "versionName": "1.18.1",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.18.1-a12c0b32.apk",
+  "sha256": "a12c0b324e4a256b7a9d93b3bdc65fb061fde8fcc88bbef91ee5cf2f65fe56de",
+  "size": 11888814,
   "minSdk": 29,
   "publishedAt": "2026-12-19",
   "notes": {
     "zh": [
-      "新增 PDF 转 EPUB：在首页把 PDF 排成电子书。文字可以重排成可调字号、可搜索、带章节与目录的 EPUB；也可以保留原页（约 150 DPI），适合扫描件和复杂版式。封面与插图、加密 PDF 密码都支持，整本书只在本机处理，结果保存在 Download/纸间。",
-      "首页电子书区块重做：EPUB → PDF 与 PDF → EPUB 收进同一张卡片；书本翻页动画更细，纸页会抬起、卷曲、落下，带阴影、光边和书签；开启减少动效时保持静止。",
-      "压缩卡片插画升级：纸叠在压板下轻轻收拢，保留「体积小了，清晰还在」的意象。",
-      "「电脑」页更利落：标题、连接状态、显示器插画与搜索/发送收进一张紧凑卡片；在常见手机屏幕上，最近文件列表能多显示几行。配对、连接中与离线状态保持原样。",
-      "EPUB 转 PDF 的中文排版继续向书籍看齐：行首的全角括号与行尾标点会悬挂到版心边缘，不再留下半字空白；标点挤压、中英混排间距与其他排版规则保持不变。",
-      "作品页新增「电子书」筛选：PDF → EPUB 的作品以书封展示，可直接用阅读器打开或分享；菜单、回收站与数量统计一并适配。"
+      "书本翻页动画重做：翻页时文字和纸页边缘始终留在纸页轮廓内，不再出现线条穿出或图形交叉；纸页抬起、卷曲、落下更干净，阴影与光边保留。开启减少动效时保持静止。",
+      "压缩文件卡片插画重做：一张大纸页变成同样内容的小纸页，配以勾选印章，一眼看懂「体积压小，清晰还在」；不再使用让人费解的压板与符号。",
+      "小米超级岛与状态栏实时进度重新设计：紧凑胶囊改为打开的书本图标和更短的操作标签（如「排版 66%」）；展开卡片以书名或文件名为标题，显示「纸间 · 电子书排版」、当前章节或页码、橙色进度条与「停止」，层级更清楚。",
+      "通知图标与文案统一：状态栏、通知和主题图标使用新的打开书本标记；书名或文件名、排队数量也会显示在通知副标题中，发到电脑时同样显示文件名与批次。"
     ],
     "es": [
-      "Nuevo: PDF a EPUB. Desde Inicio, convierte un PDF en libro digital: el texto se refluye en un EPUB con capítulos, índice, imágenes y tamaño ajustable, o se conservan las páginas tal cual (unos 150 ppp), ideal para escaneos y diseños complejos. Admite portada, imágenes y PDF cifrados con contraseña; todo ocurre en el móvil y el resultado se guarda en Download/Paperfold.",
-      "La sección de libros de Inicio se ha rehecho: EPUB → PDF y PDF → EPUB comparten una sola tarjeta; la página del libro se levanta, se curva y cae con sombras, brillo y marcador; con movimiento reducido queda quieta.",
-      "Nueva ilustración de compresión: las hojas se ordenan bajo la prensa, con la misma idea de «menos peso, la misma claridad».",
-      "Pestaña PC más ligera: título, estado de conexión, ilustración del monitor y búsqueda/envío caben en una tarjeta compacta; en pantallas habituales se ven más archivos recientes de una vez. Emparejamiento, conexión y modo sin conexión siguen igual.",
-      "La composición china de EPUB a PDF se acerca más al libro impreso: los paréntesis full-width al inicio de línea y la puntuación al final se cuelgan del margen sin dejar medio carácter en blanco; el recorte de puntuación, el espaciado chino-latino y el resto de reglas no cambian.",
-      "Trabajos estrena el filtro «Libros»: las obras PDF → EPUB se muestran como libro y se abren o comparten desde el lector; menú, papelera y recuentos se adaptan."
+      "Nuevo giro de página: el texto y los bordes de la hoja ya no se salen ni se cruzan mientras pasa la página; el levantado, la curva y el posado son más limpios, con sombra y brillo. Con movimiento reducido queda quieto.",
+      "Nueva ilustración de compresión: una hoja grande se convierte en otra más pequeña con el mismo contenido y un sello de verificación; «menos peso, la misma claridad» se entiende de un vistazo.",
+      "Rediseño del progreso en la isla de HyperOS y en la barra de estado: la cápsula compacta usa un libro abierto y una etiqueta más corta (p. ej. «PDF 66 %»); la tarjeta expandida lleva el título del libro o archivo como titular, «Paperfold · Maquetando» como subtítulo, el capítulo o página actual, barra naranja y «Detener».",
+      "Icono y textos de notificación unificados: libro abierto para la barra de estado, las notificaciones y el icono temático; el nombre del libro o archivo y las tareas en cola aparecen en el subtítulo, también al enviar al PC."
     ],
     "en": [
-      "New: PDF to EPUB. From Home, turn a PDF into an e-book: reflow its text into a searchable EPUB with chapters, contents, pictures and resizable type, or keep every page as it was (about 150 dpi), ideal for scans and complex layouts. Covers, pictures and passwords for encrypted PDFs are supported; everything happens on the phone and the result is saved to Downloads/Paperfold.",
-      "The Home e-book section is now one card for EPUB → PDF and PDF → EPUB. The book’s page lifts, curls and falls with shading, a light edge and a ribbon; reduced motion keeps it still.",
-      "A new compression illustration: sheets settle under the press, keeping the same “less weight, same clarity” idea.",
-      "A lighter PC tab: title, connection state, monitor illustration and search/send now share one compact card, so more recent files fit on screen; pairing, connecting and offline states are unchanged.",
-      "Chinese typesetting in EPUB to PDF moves closer to a printed book: full-width opening brackets at the start of a line and closing punctuation at the end now hang out to the text edge instead of leaving half a character blank; punctuation trimming, CJK–Latin spacing and the other typesetting rules are unchanged.",
-      "Works gains an E-books filter: PDF → EPUB works appear as books and open or share straight to a reader; menus, Trash and counts follow."
+      "Redesigned page turn: text and page edges now stay inside the moving sheet, so lines no longer stick out or cross each other; the lift, curl and landing are cleaner, with shadow and edge light intact. Reduced motion keeps it still.",
+      "Redesigned compression illustration: one large page becomes a smaller page with the same content and a check seal, so “less weight, same clarity” reads at a glance; the confusing press and symbols are gone.",
+      "HyperOS island and status-bar live progress redesigned: the compact pill now uses an open-book icon and a shorter action label (e.g. “PDF 66%”); the expanded card leads with the book or file name, shows “Paperfold · Typesetting” as its label, the current chapter or page, an orange progress bar and “Stop”.",
+      "Unified notification icon and copy: the open book now appears in the status bar, notifications and themed icon; book/file names and queued tasks show in the secondary line, including when sending to the PC."
     ]
   }
 }
