@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "versionCode": 53,
-  "versionName": "1.18.1",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.18.1-a12c0b32.apk",
-  "sha256": "a12c0b324e4a256b7a9d93b3bdc65fb061fde8fcc88bbef91ee5cf2f65fe56de",
-  "size": 11888814,
+  "versionCode": 54,
+  "versionName": "1.18.2",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.18.2-3d9a0062.apk",
+  "sha256": "3d9a0062f2be6abb3becef6a8e0ad50074d4629ba63dce7e0ba42eb3e8d1b181",
+  "size": 11927388,
   "minSdk": 29,
   "publishedAt": "2026-12-19",
   "notes": {
     "zh": [
-      "书本翻页动画重做：翻页时文字和纸页边缘始终留在纸页轮廓内，不再出现线条穿出或图形交叉；纸页抬起、卷曲、落下更干净，阴影与光边保留。开启减少动效时保持静止。",
-      "压缩文件卡片插画重做：一张大纸页变成同样内容的小纸页，配以勾选印章，一眼看懂「体积压小，清晰还在」；不再使用让人费解的压板与符号。",
-      "小米超级岛与状态栏实时进度重新设计：紧凑胶囊改为打开的书本图标和更短的操作标签（如「排版 66%」）；展开卡片以书名或文件名为标题，显示「纸间 · 电子书排版」、当前章节或页码、橙色进度条与「停止」，层级更清楚。",
-      "通知图标与文案统一：状态栏、通知和主题图标使用新的打开书本标记；书名或文件名、排队数量也会显示在通知副标题中，发到电脑时同样显示文件名与批次。"
+      "删除作品现在是真删除：生成的 PDF、EPUB 或图片会从手机的下载目录/相册移到纸间回收站，公共目录里不再保留，不再只是从作品页隐藏。30 天内可以恢复；恢复会把文件放回原目录，并保持原文件名（已实测 PDF 与整组 JPG）。",
+      "永久删除与清空回收站会把回收站里的文件从手机移除；原始来源文件（你选择的 PDF、EPUB 或照片）始终不会被删除。旧版本留在回收站里的作品会在更新后自动纳入这套管理。",
+      "作品页的回收站图标不再显示红点或数量角标；删除确认框会说明文件去向、可恢复性与原始文件不受影响。",
+      "把「加密 PDF」的说法改成「带密码的 PDF」：纸间没有给 PDF 加密码的功能，而是支持打开本来就带密码的 PDF——在 PDF → JPG、压缩或 PDF → EPUB 里选中后会弹出密码框；密码只在本机解锁，不上传也不保存。"
     ],
     "es": [
-      "Nuevo giro de página: el texto y los bordes de la hoja ya no se salen ni se cruzan mientras pasa la página; el levantado, la curva y el posado son más limpios, con sombra y brillo. Con movimiento reducido queda quieto.",
-      "Nueva ilustración de compresión: una hoja grande se convierte en otra más pequeña con el mismo contenido y un sello de verificación; «menos peso, la misma claridad» se entiende de un vistazo.",
-      "Rediseño del progreso en la isla de HyperOS y en la barra de estado: la cápsula compacta usa un libro abierto y una etiqueta más corta (p. ej. «PDF 66 %»); la tarjeta expandida lleva el título del libro o archivo como titular, «Paperfold · Maquetando» como subtítulo, el capítulo o página actual, barra naranja y «Detener».",
-      "Icono y textos de notificación unificados: libro abierto para la barra de estado, las notificaciones y el icono temático; el nombre del libro o archivo y las tareas en cola aparecen en el subtítulo, también al enviar al PC."
+      "Eliminar un trabajo ahora borra de verdad: el PDF, EPUB o las imágenes generadas salen de Descargas o de la galería y pasan a la papelera de Paperfold; ya no se quedan en la carpeta pública ni se limitan a ocultarse de Trabajos. Puedes recuperarlos durante 30 días; al restaurar vuelven a su carpeta con su nombre original (probado con PDF y con un conjunto de JPG).",
+      "Eliminar definitivamente o vaciar la papelera quita los archivos del móvil; los archivos de origen (el PDF, EPUB o las fotos que elegiste) nunca se borran. Los trabajos que ya estaban en la papelera antes de actualizar se incorporan a esta gestión automáticamente.",
+      "El icono de la papelera en Trabajos ya no muestra punto rojo ni contador; el diálogo de borrado explica adónde van los archivos, que se pueden recuperar y que el original no se toca.",
+      "Cambiamos «PDF cifrado» por «PDF con contraseña»: Paperfold no pone contraseñas a un PDF, sino que abre PDF que ya la tienen: al elegirlos en PDF → JPG, Comprimir o PDF → EPUB aparece el campo de contraseña; se desbloquea solo en el móvil y no se sube ni se guarda."
     ],
     "en": [
-      "Redesigned page turn: text and page edges now stay inside the moving sheet, so lines no longer stick out or cross each other; the lift, curl and landing are cleaner, with shadow and edge light intact. Reduced motion keeps it still.",
-      "Redesigned compression illustration: one large page becomes a smaller page with the same content and a check seal, so “less weight, same clarity” reads at a glance; the confusing press and symbols are gone.",
-      "HyperOS island and status-bar live progress redesigned: the compact pill now uses an open-book icon and a shorter action label (e.g. “PDF 66%”); the expanded card leads with the book or file name, shows “Paperfold · Typesetting” as its label, the current chapter or page, an orange progress bar and “Stop”.",
-      "Unified notification icon and copy: the open book now appears in the status bar, notifications and themed icon; book/file names and queued tasks show in the secondary line, including when sending to the PC."
+      "Deleting a work now really deletes: the generated PDF, EPUB or images move out of Downloads / your gallery into Paperfold’s Trash instead of merely hiding from Works. You can restore them for 30 days; restoring puts them back in the original folder under the original file name (tested with a PDF and a full set of JPGs).",
+      "Permanent delete and Empty trash remove those files from the phone; the original source files (the PDF, EPUB or photos you picked) are never deleted. Works already in Trash from older versions are adopted into the same model automatically on update.",
+      "The Trash icon in Works no longer shows a red dot or count badge; the delete dialog explains where the files go, that they can be restored, and that originals are untouched.",
+      "We renamed “encrypted PDF” to “password-protected PDF”: Paperfold does not add passwords to PDFs; it opens PDFs that already have one. Pick one in PDF → JPG, Compress or PDF → EPUB and it asks for the password; it unlocks on the phone only and is never uploaded or saved."
     ]
   }
 }
