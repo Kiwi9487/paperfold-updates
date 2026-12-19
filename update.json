@@ -1,30 +1,33 @@
 {
   "schema": 1,
-  "versionCode": 54,
-  "versionName": "1.18.2",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.18.2-3d9a0062.apk",
-  "sha256": "3d9a0062f2be6abb3becef6a8e0ad50074d4629ba63dce7e0ba42eb3e8d1b181",
-  "size": 11927388,
+  "versionCode": 55,
+  "versionName": "1.19.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.19.0-09959292.apk",
+  "sha256": "099592923ba9d88d161f99e55e0b6fb3028ffdf92596f1fd86c2f3658523bf17",
+  "size": 11955856,
   "minSdk": 29,
   "publishedAt": "2026-12-19",
   "notes": {
     "zh": [
-      "删除作品现在是真删除：生成的 PDF、EPUB 或图片会从手机的下载目录/相册移到纸间回收站，公共目录里不再保留，不再只是从作品页隐藏。30 天内可以恢复；恢复会把文件放回原目录，并保持原文件名（已实测 PDF 与整组 JPG）。",
-      "永久删除与清空回收站会把回收站里的文件从手机移除；原始来源文件（你选择的 PDF、EPUB 或照片）始终不会被删除。旧版本留在回收站里的作品会在更新后自动纳入这套管理。",
-      "作品页的回收站图标不再显示红点或数量角标；删除确认框会说明文件去向、可恢复性与原始文件不受影响。",
-      "把「加密 PDF」的说法改成「带密码的 PDF」：纸间没有给 PDF 加密码的功能，而是支持打开本来就带密码的 PDF——在 PDF → JPG、压缩或 PDF → EPUB 里选中后会弹出密码框；密码只在本机解锁，不上传也不保存。"
+      "JPG → PDF 新增可选的「打开密码」：在「排版设置」最下方打开开关，输入并确认 4–32 位密码，就能在装订照片成 PDF 时顺手加一把锁。不开启时，JPG → PDF 与以前完全一样；首页不再单独设「PDF 加密」入口。",
+      "打开这份 PDF 时需要输入密码；打印、复制和编辑权限不受限制。原图不会被改动，加密后的 PDF 保存到下载目录（中文为 Download/纸间，英文为 Download/Paperfold），文件名会带「（已加密） / (locked) / (protegido)」标记。",
+      "密码只在本机使用，不上传、不保存，也不会写进队列草稿；如果 App 在后台任务完成前被系统结束，带密码的排队任务会被丢弃，而不会悄悄生成一份没有密码的 PDF。忘记密码无法找回，请自己记牢。",
+      "作品页与结果页会显示锁标记和「已设打开密码」；删除、恢复与永久删除仍按既有回收站流程处理，恢复后的带密码 PDF 仍需原密码才能打开。",
+      "「带密码的 PDF」仍支持在 PDF → JPG、压缩与 PDF → EPUB 中解锁本来就带密码的文件；官网 FAQ 与说明已同步更新。"
     ],
     "es": [
-      "Eliminar un trabajo ahora borra de verdad: el PDF, EPUB o las imágenes generadas salen de Descargas o de la galería y pasan a la papelera de Paperfold; ya no se quedan en la carpeta pública ni se limitan a ocultarse de Trabajos. Puedes recuperarlos durante 30 días; al restaurar vuelven a su carpeta con su nombre original (probado con PDF y con un conjunto de JPG).",
-      "Eliminar definitivamente o vaciar la papelera quita los archivos del móvil; los archivos de origen (el PDF, EPUB o las fotos que elegiste) nunca se borran. Los trabajos que ya estaban en la papelera antes de actualizar se incorporan a esta gestión automáticamente.",
-      "El icono de la papelera en Trabajos ya no muestra punto rojo ni contador; el diálogo de borrado explica adónde van los archivos, que se pueden recuperar y que el original no se toca.",
-      "Cambiamos «PDF cifrado» por «PDF con contraseña»: Paperfold no pone contraseñas a un PDF, sino que abre PDF que ya la tienen: al elegirlos en PDF → JPG, Comprimir o PDF → EPUB aparece el campo de contraseña; se desbloquea solo en el móvil y no se sube ni se guarda."
+      "JPG → PDF añade una «contraseña de apertura» opcional: abre el interruptor al final de «Ajustes de página», escribe y confirma una contraseña de 4–32 caracteres y el PDF que encuadernas con tus fotos quedará protegido. Si no lo activas, JPG → PDF funciona igual que antes; ya no hay una entrada independiente de «cifrar PDF» en la pantalla de inicio.",
+      "Para abrir ese PDF hará falta la contraseña; imprimir, copiar y editar siguen permitidos. Las fotos originales no se tocan y el PDF cifrado se guarda en la carpeta de descargas (Download/Paperfold), con el sufijo «(protegido)» en el nombre.",
+      "La contraseña se usa solo en el móvil: no se sube, no se guarda y no se escribe en los borradores de la cola. Si la app se cierra antes de completar la tarea en segundo plano, la tarea con contraseña se descarta en lugar de generar en silencio un PDF sin protección. Si olvidas la contraseña, no se puede recuperar.",
+      "Trabajos y la pantalla de resultado muestran el candado y «contraseña de apertura»; borrar, restaurar y eliminar definitivamente siguen el flujo de la papelera, y un PDF restaurado sigue pidiendo su contraseña.",
+      "«PDF con contraseña» sigue funcionando para abrir archivos que ya la tenían en PDF → JPG, Comprimir y PDF → EPUB; la web y sus preguntas frecuentes se han actualizado."
     ],
     "en": [
-      "Deleting a work now really deletes: the generated PDF, EPUB or images move out of Downloads / your gallery into Paperfold’s Trash instead of merely hiding from Works. You can restore them for 30 days; restoring puts them back in the original folder under the original file name (tested with a PDF and a full set of JPGs).",
-      "Permanent delete and Empty trash remove those files from the phone; the original source files (the PDF, EPUB or photos you picked) are never deleted. Works already in Trash from older versions are adopted into the same model automatically on update.",
-      "The Trash icon in Works no longer shows a red dot or count badge; the delete dialog explains where the files go, that they can be restored, and that originals are untouched.",
-      "We renamed “encrypted PDF” to “password-protected PDF”: Paperfold does not add passwords to PDFs; it opens PDFs that already have one. Pick one in PDF → JPG, Compress or PDF → EPUB and it asks for the password; it unlocks on the phone only and is never uploaded or saved."
+      "JPG → PDF now offers an optional open password: switch it on at the bottom of Page settings, enter and confirm a 4–32 character password, and the PDF you bind from photos is locked as it is created. Leave it off and JPG → PDF works exactly as before; there is no separate “encrypt PDF” entry on Home.",
+      "Opening that PDF requires the password; printing, copying and editing stay allowed. Your original photos are untouched, and the encrypted PDF is saved to Downloads (Download/Paperfold), with “(locked)” added to its file name.",
+      "The password is used on the phone only: it is never uploaded, saved, or written to queue drafts. If the app is closed before a background job finishes, a queued password job is discarded instead of silently producing an unprotected PDF. A forgotten password cannot be recovered.",
+      "Works and the result screen show a lock and “open password set”; delete, restore and permanent delete keep using the existing Trash flow, and a restored locked PDF still needs its password.",
+      "Password-protected PDFs can still be opened in PDF → JPG, Compress and PDF → EPUB; the website and its FAQ now describe the optional JPG → PDF password."
     ]
   }
 }
