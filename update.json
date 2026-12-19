@@ -1,36 +1,33 @@
 {
   "schema": 1,
-  "versionCode": 57,
-  "versionName": "1.21.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.21.0-247b1c18.apk",
-  "sha256": "247b1c18eaf8f375caf62edcbb579ea0d990de408dcff13d5116c1e04c4d626e",
-  "size": 12813459,
+  "versionCode": 58,
+  "versionName": "1.22.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.22.0-75a95f14.apk",
+  "sha256": "75a95f14ad86dba683206df4de51826966c6a20f8199ceaadfc343fac8b6643b",
+  "size": 12816794,
   "minSdk": 29,
   "publishedAt": "2026-12-20",
   "notes": {
     "zh": [
-      "EPUB → PDF 的数学排版更进一步：明显超过版心宽度（约 1.3 倍以上）的单行公式，会自动在顶层等号、加减号等运算符处折成多行对齐公式；括号、矩阵、\\left…\\right 与环境内部保持完整，不会被从中间撕开。",
-      "折行时保留原来的公式编号、\\label 锚点与同章 \\eqref 引用；可搜索、可复制的 TeX 源码仍是原始公式。只略微超出一点的公式（例如约 1.2 倍宽的矩阵乘积）仍等比缩小在一行内，不会为了换行把整章撑长。",
-      "引导公式的短句（例如「一个长等式链：」）不再孤零零留在页脚：它会和后面的公式一起换页，数学书里常见的「先引导、再展示」节奏更完整。",
-      "作者已经写好的 aligned / align / cases 多行公式不会被自动改写，超宽时仍按需缩放；行内公式不拆行；跨章节引用仍不解析。",
-      "没有公式的书籍与 1.20.0 逐像素一致；现有数学样书（math-01/02/03/06）输出保持不变，新增宽公式样书验证折行、编号与引用的保留。",
-      "「版权与许可」面板补列 MathJax、PdfBox-Android 与 hyph-utf8；许可证文件随 APK 与仓库提供。"
+      "行内公式也能换行了：宽度超过半行的行内公式，会在排版完成后按顶层等号、加减号等运算符拆成相邻片段，片段之间用正常空格连接；同一行内的间距照常，行末则可在运算符处自然换行。句子里的长展开、长求和、长分式链不再只能整块挪到下一行，中英文段落都更均匀。",
+      "只拆真正长的行内公式：短公式保持一个整体；带 \\ref / \\eqref / \\label / \\tag 的公式，以及含矩阵、aligned、cases 等环境的公式不拆，避免编号与引用失效。原始 TeX 源码仍完整保留在可搜索、可复制的文本层里，且只出现一次。",
+      "实测：8 项平方展开在英文句子里自然折成多行；中文段落里的长公式不再需要把整段改成左对齐来避免字距被拉开；关系式 a_1+…+a_6 \\le b_1+…+b_6 可按关系/运算符换行；math-07 的宽公式折行、\\eqref 引用与编号和 1.21.0 完全一致。",
+      "非数学书籍仍与 1.21.0 逐像素一致；现有数学样书中，行内公式超过半行的段落会随之更均匀，页数均未增加：math-02 第 5 页、math-03 第 3 页、math-06 第 1 页；math-01 仅脚注里的公式被拆分，视觉相同。",
+      "仍未做：括号、矩阵与 \\text 内部不拆；作者写好的多行公式不重排；跨章节引用、中文整段最优断行、全局分页与脚注跨页、microtype 等继续留到后续版本。"
     ],
     "es": [
-      "La composición matemática de EPUB → PDF da un paso más: una fórmula de una sola línea claramente más ancha que la caja de texto (más de unas 1,3 veces) se parte automáticamente en una fórmula alineada de varias líneas por las relaciones y los operadores binarios de primer nivel; los paréntesis, las matrices, \\left…\\right y los entornos se mantienen enteros y nunca se rasgan por la mitad.",
-      "Al partirse se conservan el número de ecuación, el ancla de \\label y las referencias \\eqref del mismo capítulo; el código TeX buscable y copiable sigue siendo la fórmula original. Las fórmulas solo un poco demasiado anchas (por ejemplo, un producto de matrices de unas 1,2 veces) se siguen reduciendo en una línea, para que un capítulo no crezca solo porque una fórmula deba partirse.",
-      "Una frase breve que introduce una fórmula (como «Una cadena larga de igualdades:») ya no queda sola al pie de la página: pasa a la página siguiente junto con su fórmula, manteniendo el ritmo de «primero se presenta, después se muestra» habitual en un libro de matemáticas.",
-      "Los desarrollos aligned / align / cases escritos por el autor no se reescriben y se reducen si hace falta; las fórmulas en línea no se parten; las referencias entre capítulos siguen sin resolverse.",
-      "Los libros sin fórmulas siguen siendo idénticos píxel a píxel a 1.20.0; las muestras matemáticas existentes (math-01/02/03/06) no cambian, y una nueva muestra de fórmulas anchas comprueba las particiones y la conservación de números y referencias.",
-      "El panel «Copyright y licencias» incluye ahora MathJax, PdfBox-Android y hyph-utf8; sus licencias viajan con la APK y el repositorio."
+      "Las fórmulas en línea también se parten: una fórmula en línea más ancha que media línea se divide, después de componerla, por las relaciones y los operadores binarios de primer nivel en fragmentos contiguos unidos por espacios normales. En la misma línea el espaciado sigue siendo el de TeX, pero al final de la línea se puede cortar en cualquier operador. Los desarrollos, sumatorias y cadenas de fracciones largas dentro de una frase ya no obligan a mover todo el bloque a la línea siguiente, y los párrafos en chino e inglés quedan más parejos.",
+      "Solo se parten las fórmulas en línea realmente largas: las cortas siguen siendo un solo bloque; las que contienen \\ref / \\eqref / \\label / \\tag o algún entorno de matriz, aligned o cases no se parten, para que la numeración y las referencias no fallen. El código TeX original sigue completo y aparece una sola vez en la capa de texto buscable y copiable.",
+      "Comprobado: el desarrollo de un cuadrado con ocho términos se parte de forma natural dentro de una frase en inglés; las fórmulas largas de un párrafo en chino ya no obligan a dejar todo el párrafo alineado a la izquierda para evitar huecos; a_1+…+a_6 \\le b_1+…+b_6 se parte por la relación y los operadores; en math-07 la partición de fórmulas destacadas, las referencias \\eqref y la numeración son idénticas a 1.21.0.",
+      "Los libros sin fórmulas siguen siendo idénticos píxel a píxel a 1.21.0; en las muestras matemáticas existentes, los párrafos con fórmulas en línea de más de media línea quedan más parejos sin aumentar el número de páginas: math-02 página 5, math-03 página 3, math-06 página 1; en math-01 solo se parte una fórmula de la nota al pie, con el mismo aspecto.",
+      "Pendiente: no se parte dentro de paréntesis, matrices ni \\text; los desarrollos de varias líneas escritos por el autor no se vuelven a partir; las referencias entre capítulos, la partición óptima de párrafos en chino, la paginación global con notas a pie de página y el microtype siguen para versiones posteriores."
     ],
     "en": [
-      "EPUB → PDF's math typesetting goes one step further: a single-line formula clearly wider than the measure (more than about 1.3×) now breaks at top-level relations and binary operators into an aligned multi-line display; parentheses, matrices, \\left…\\right and environments stay whole and are never torn in the middle.",
-      "Breaking preserves the equation number, \\label anchor and same-chapter \\eqref references, and the searchable/copyable TeX source stays the original formula. Formulas only slightly too wide (a 1.2× matrix product, say) still scale down on one line, so a chapter does not grow just because a formula has to wrap.",
-      "A short lead-in sentence such as “A long chain of equalities:” is no longer stranded at the foot of a page: it moves to the next page with its formula, keeping the usual present-then-show rhythm of a maths book.",
-      "Author-written aligned / align / cases displays are left as written and scaled if needed; inline formulas are not split; cross-chapter references still do not resolve.",
-      "Books without formulas remain pixel-identical to 1.20.0; the existing math samples (math-01/02/03/06) are unchanged, and a new wide-formula sample exercises wrapping together with number and reference preservation.",
-      "The Copyright and licenses panel now lists MathJax, PdfBox-Android and hyph-utf8; their licence texts ship with the APK and repository."
+      "Inline formulas now wrap too: an inline formula wider than half the line is split after typesetting at top-level relations and binary operators into adjacent pieces joined by normal spaces. Spacing on the same line stays TeX-like, while the line may break at any operator at the end of a line. Long expansions, sums and chains of fractions inside a sentence no longer force the whole block onto the next line, and both Chinese and English paragraphs fill more evenly.",
+      "Only genuinely long inline formulas are split: short formulas stay one box; formulas containing \\ref / \\eqref / \\label / \\tag, or any matrix, aligned or cases environment, are left whole so numbering and references cannot break. The original TeX source stays complete and appears once in the searchable/copyable text layer.",
+      "Measured: the eight-term square expansion wraps naturally inside an English sentence; long formulas in a Chinese paragraph no longer force the paragraph ragged-right to avoid stretched spacing; a_1+…+a_6 \\le b_1+…+b_6 breaks at the relation and operators; math-07's display breaking, \\eqref references and numbering are identical to 1.21.0.",
+      "Books without formulas remain pixel-identical to 1.21.0; in the existing math samples, paragraphs with inline formulas over half a line become more even with no page-count increase (math-02 page 5, math-03 page 3, math-06 page 1); math-01 only splits a footnote formula with the same visual result.",
+      "Still not done: no breaking inside parentheses, matrices or \\text; author-written multi-line displays are not re-broken; cross-chapter references, optimal CJK paragraphs, global pagination/footnote splitting and microtype remain for later versions."
     ]
   }
 }
