@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "versionCode": 58,
-  "versionName": "1.22.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.22.0-75a95f14.apk",
-  "sha256": "75a95f14ad86dba683206df4de51826966c6a20f8199ceaadfc343fac8b6643b",
-  "size": 12816794,
+  "versionCode": 59,
+  "versionName": "1.23.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.23.0-48ccc869.apk",
+  "sha256": "48ccc86922642decfe93b53b2c24596f0ccf93b73316fcde8a93436449fad6e4",
+  "size": 12836796,
   "minSdk": 29,
-  "publishedAt": "2026-12-20",
+  "publishedAt": "2026-12-22",
   "notes": {
     "zh": [
-      "行内公式也能换行了：宽度超过半行的行内公式，会在排版完成后按顶层等号、加减号等运算符拆成相邻片段，片段之间用正常空格连接；同一行内的间距照常，行末则可在运算符处自然换行。句子里的长展开、长求和、长分式链不再只能整块挪到下一行，中英文段落都更均匀。",
-      "只拆真正长的行内公式：短公式保持一个整体；带 \\ref / \\eqref / \\label / \\tag 的公式，以及含矩阵、aligned、cases 等环境的公式不拆，避免编号与引用失效。原始 TeX 源码仍完整保留在可搜索、可复制的文本层里，且只出现一次。",
-      "实测：8 项平方展开在英文句子里自然折成多行；中文段落里的长公式不再需要把整段改成左对齐来避免字距被拉开；关系式 a_1+…+a_6 \\le b_1+…+b_6 可按关系/运算符换行；math-07 的宽公式折行、\\eqref 引用与编号和 1.21.0 完全一致。",
-      "非数学书籍仍与 1.21.0 逐像素一致；现有数学样书中，行内公式超过半行的段落会随之更均匀，页数均未增加：math-02 第 5 页、math-03 第 3 页、math-06 第 1 页；math-01 仅脚注里的公式被拆分，视觉相同。",
-      "仍未做：括号、矩阵与 \\text 内部不拆；作者写好的多行公式不重排；跨章节引用、中文整段最优断行、全局分页与脚注跨页、microtype 等继续留到后续版本。"
+      "EPUB → PDF 现在能解析跨章节的公式引用：\\eqref / \\ref 指向别的章时，会显示那条公式的编号，点一下就跳到那一章。以前只能显示 (???)。",
+      "有跨章引用的书改为按章编号：第三章的公式是 (3.1)、(3.2)，附录 A 是 (A.1)，前言里的公式不带章号。章号取自目录里的章标题，标题没写数字时按目录顺序数。一章分成几个文件时接着往下编，不会重号；作者手写的 \\tag 原样保留。",
+      "修正链接跳错章：好几章用了同名的脚注、锚点或公式标签时，点第二章的脚注会跳到第一章，现在每条链接都留在自己那一章。这对所有 EPUB 都有效，重新转换一次就好。",
+      "没有跨章引用的书，版面和 1.22.0 一样，公式仍是每章各自的 (1)、(2)。14 本样书逐页对比，没有一处不同。",
+      "还做不到：跨章引用只跳到目标章的第一页，不能直接停在那条公式上；同一个标签在别的好几章里都有时，不去猜是哪一个，仍显示 (???)；一个文件里装了好几章时，公式都用其中第一章的章号。"
     ],
     "es": [
-      "Las fórmulas en línea también se parten: una fórmula en línea más ancha que media línea se divide, después de componerla, por las relaciones y los operadores binarios de primer nivel en fragmentos contiguos unidos por espacios normales. En la misma línea el espaciado sigue siendo el de TeX, pero al final de la línea se puede cortar en cualquier operador. Los desarrollos, sumatorias y cadenas de fracciones largas dentro de una frase ya no obligan a mover todo el bloque a la línea siguiente, y los párrafos en chino e inglés quedan más parejos.",
-      "Solo se parten las fórmulas en línea realmente largas: las cortas siguen siendo un solo bloque; las que contienen \\ref / \\eqref / \\label / \\tag o algún entorno de matriz, aligned o cases no se parten, para que la numeración y las referencias no fallen. El código TeX original sigue completo y aparece una sola vez en la capa de texto buscable y copiable.",
-      "Comprobado: el desarrollo de un cuadrado con ocho términos se parte de forma natural dentro de una frase en inglés; las fórmulas largas de un párrafo en chino ya no obligan a dejar todo el párrafo alineado a la izquierda para evitar huecos; a_1+…+a_6 \\le b_1+…+b_6 se parte por la relación y los operadores; en math-07 la partición de fórmulas destacadas, las referencias \\eqref y la numeración son idénticas a 1.21.0.",
-      "Los libros sin fórmulas siguen siendo idénticos píxel a píxel a 1.21.0; en las muestras matemáticas existentes, los párrafos con fórmulas en línea de más de media línea quedan más parejos sin aumentar el número de páginas: math-02 página 5, math-03 página 3, math-06 página 1; en math-01 solo se parte una fórmula de la nota al pie, con el mismo aspecto.",
-      "Pendiente: no se parte dentro de paréntesis, matrices ni \\text; los desarrollos de varias líneas escritos por el autor no se vuelven a partir; las referencias entre capítulos, la partición óptima de párrafos en chino, la paginación global con notas a pie de página y el microtype siguen para versiones posteriores."
+      "EPUB → PDF ya resuelve las referencias a fórmulas de otros capítulos: cuando \\eqref o \\ref apunta a otro capítulo, se ve el número de esa fórmula y, al tocarlo, se salta a ese capítulo. Antes solo aparecía (???).",
+      "Los libros con esas referencias se numeran por capítulos: las fórmulas del capítulo 3 son (3.1), (3.2); las del apéndice A, (A.1); las del prólogo van sin número de capítulo. El número sale del título del capítulo en el índice o, si los títulos no llevan número, del orden del índice. Un capítulo repartido en varios archivos sigue contando sin repetir números, y los \\tag escritos a mano se respetan.",
+      "Corregido: enlaces que saltaban a otro capítulo. Si varios capítulos usaban el mismo nombre para una nota, un ancla o una etiqueta de fórmula, la nota del capítulo 2 llevaba a la del capítulo 1; ahora cada enlace se queda en su capítulo. Vale para cualquier EPUB: basta con volver a convertirlo.",
+      "Los libros sin referencias entre capítulos quedan igual que en 1.22.0, con los números (1), (2) propios de cada capítulo. Comparamos 14 libros de muestra página a página y no cambió nada.",
+      "Todavía no: una referencia a otro capítulo lleva a su primera página, no a la fórmula misma; si una etiqueta se repite en varios de los otros capítulos, no se adivina cuál es y sigue saliendo (???); y si un archivo contiene varios capítulos, todas sus fórmulas llevan el número del primero."
     ],
     "en": [
-      "Inline formulas now wrap too: an inline formula wider than half the line is split after typesetting at top-level relations and binary operators into adjacent pieces joined by normal spaces. Spacing on the same line stays TeX-like, while the line may break at any operator at the end of a line. Long expansions, sums and chains of fractions inside a sentence no longer force the whole block onto the next line, and both Chinese and English paragraphs fill more evenly.",
-      "Only genuinely long inline formulas are split: short formulas stay one box; formulas containing \\ref / \\eqref / \\label / \\tag, or any matrix, aligned or cases environment, are left whole so numbering and references cannot break. The original TeX source stays complete and appears once in the searchable/copyable text layer.",
-      "Measured: the eight-term square expansion wraps naturally inside an English sentence; long formulas in a Chinese paragraph no longer force the paragraph ragged-right to avoid stretched spacing; a_1+…+a_6 \\le b_1+…+b_6 breaks at the relation and operators; math-07's display breaking, \\eqref references and numbering are identical to 1.21.0.",
-      "Books without formulas remain pixel-identical to 1.21.0; in the existing math samples, paragraphs with inline formulas over half a line become more even with no page-count increase (math-02 page 5, math-03 page 3, math-06 page 1); math-01 only splits a footnote formula with the same visual result.",
-      "Still not done: no breaking inside parentheses, matrices or \\text; author-written multi-line displays are not re-broken; cross-chapter references, optimal CJK paragraphs, global pagination/footnote splitting and microtype remain for later versions."
+      "EPUB → PDF now resolves references to formulas in other chapters: when \\eqref or \\ref points at another chapter, you see that formula’s number, and tapping it takes you to that chapter. Until now it only read (???).",
+      "Books with such references are numbered by chapter: formulas in Chapter 3 read (3.1), (3.2), those in Appendix A read (A.1), and those in a preface carry no chapter number. The number comes from the chapter’s title in the contents, or from the order of the contents when the titles have none. A chapter split over several files goes on counting, so no number repeats, and hand-written \\tag numbers stay as they are.",
+      "Fixed: links that jumped to the wrong chapter. When several chapters used the same name for a note, an anchor or a formula label, tapping a note in chapter 2 took you to chapter 1. Every link now stays in its own chapter. This helps any EPUB: just convert it again.",
+      "Books without references between chapters look exactly as in 1.22.0 and keep each chapter’s own (1), (2). We compared 14 sample books page by page and found no difference.",
+      "Not yet: a reference to another chapter takes you to its first page, not to the formula itself; a label that several other chapters share is not guessed at and still reads (???); and when one file holds several chapters, all its formulas carry the first one’s number."
     ]
   }
 }
