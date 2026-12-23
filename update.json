@@ -1,42 +1,33 @@
 {
   "schema": 1,
-  "versionCode": 60,
-  "versionName": "1.24.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.24.0-846680ed.apk",
-  "sha256": "846680ed707e535b619a1ea75aa34d59c393c89289bf93e05f48ffdf3e38f89c",
-  "size": 10610720,
+  "versionCode": 61,
+  "versionName": "1.25.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.25.0-d1ede123.apk",
+  "sha256": "d1ede123c572aa5c3aa2285f2e12b452672594c30996ae6bf1e104ad4dbc3fc3",
+  "size": 10835720,
   "minSdk": 29,
   "publishedAt": "2026-12-23",
   "notes": {
     "zh": [
-      "新功能「拍照成册」：对着纸张拍照，纸间会找到纸的边，自动拉正、去掉阴影，一页一页叠好，最后装订成 PDF。边角可以自己微调，能选彩色、黑白或原图，也能从相册里选照片。全部在手机上完成，不上传。",
-      "新功能「整理 PDF」：把一份或几份 PDF 的页面摊开，长按拖动换顺序，也能旋转、删除，或者合成一份。每一步都能撤销，存成新文件，原文件不会改动。",
-      "从别的应用分享 PDF 到纸间时，先问你想做什么：转成图片、压小体积、排成电子书，还是整理页面。",
-      "作品更好管：可以改名，长按就能多选，能一次发到电脑；删除后可以马上撤销，也不再只保留最近 60 份。",
-      "看转好的图片时，点哪张就打开哪张，双指或双击就能放大看清楚。",
-      "EPUB 转 PDF 更准：点注释编号、公式引用或书签，直接落到那一处，不再只到那一章的第一页；页脚的脚注编号现在也能点。几章放在同一个文件里的书，页眉写当页所在那一章的章名。以前转好的书，重新转换一次就有这些变化。",
-      "看着更舒服：标题字体补齐了缺的字，小字更大更清楚，页面顶部不再有一道硬边，电脑页更简洁。",
-      "安装包比之前小一些。拍照成册是第一版，如果某些纸张或光线下找边不准，可以手动拖动四个角。"
+      "PDF 转电子书重做了：双栏不串行，公式、图和表格留在原位。",
+      "有新版时，首页贴一张小纸条告诉你，不弹窗，随手能关。",
+      "每天最多自动查一次新版，可以在设置里关掉。",
+      "拍照成册不再给风景和人像改颜色。",
+      "所有更新说明都改短了，一眼就能看懂。"
     ],
     "es": [
-      "Nuevo, «Escanear páginas»: fotografía una hoja y Paperfold encuentra sus bordes, la endereza, le quita la sombra y va apilando las páginas hasta crear un PDF. Puedes ajustar las esquinas, elegir color, blanco y negro u original, y añadir fotos de la galería. Todo ocurre en el teléfono; no se sube nada.",
-      "Nuevo, «Organizar PDF»: extiende las páginas de uno o varios PDF, mantén pulsada una y arrástrala a su sitio, gírala, elimínala o únelo todo en un solo archivo. Cada paso se puede deshacer y se guarda un PDF nuevo; los originales no cambian.",
-      "Al compartir un PDF con Paperfold, primero te pregunta qué quieres hacer: convertirlo en imágenes, reducirlo, hacer un libro digital u organizar sus páginas.",
-      "Tus trabajos, más fáciles de manejar: cámbiales el nombre, mantén pulsado para elegir varios y envíalos juntos al PC. Lo que elimines se puede recuperar al momento, y ya no hay un límite de 60.",
-      "Al ver las imágenes convertidas, toca una para abrir justo esa y amplíala con dos dedos o con un doble toque.",
-      "EPUB → PDF, más preciso: al tocar el número de una nota, la referencia a una fórmula o un marcador, llegas al punto exacto y no solo a la primera página del capítulo; las notas al pie también responden ya. En los libros con varios capítulos en un mismo archivo, el encabezado muestra el capítulo de esa página. Vuelve a convertir el libro para tener estos cambios.",
-      "Más agradable a la vista: letra pequeña más grande y clara, sin borde duro en la parte superior y una página de PC más sencilla.",
-      "La app ocupa algo menos. «Escanear páginas» es una primera versión: si no acierta con los bordes por la hoja o por la luz, arrastra las cuatro esquinas a mano."
+      "PDF a libro, renovado: columnas en orden; fórmulas, imágenes y tablas, en su sitio.",
+      "Una nota en Inicio te avisa de las novedades. Sin ventanas emergentes y fácil de cerrar.",
+      "Paperfold busca actualizaciones como máximo una vez al día. Puedes desactivarlo en Ajustes.",
+      "«Escanear páginas» ya no altera los colores de paisajes y retratos.",
+      "Todas las notas de versión son ahora breves y claras."
     ],
     "en": [
-      "New, “Scan pages”: photograph a sheet and Paperfold finds its edges, straightens it, removes the shadow and stacks the pages until you bind them into a PDF. Adjust the corners yourself, choose colour, black and white or the original, and add photos from your gallery. Everything happens on the phone; nothing is uploaded.",
-      "New, “Arrange PDF”: lay out the pages of one or several PDFs, hold and drag them into order, rotate or delete them, or join everything into one file. Every step can be undone, and the result is a new PDF; the originals stay as they are.",
-      "When you share a PDF to Paperfold, it first asks what you want: turn it into images, make it smaller, make an e-book, or arrange its pages.",
-      "Works are easier to manage: rename them, press and hold to select several, and send them to your PC together. A deletion can be undone right away, and the list no longer stops at 60.",
-      "When you look at converted images, tap one to open exactly that one, then pinch or double-tap to zoom in.",
-      "EPUB → PDF is more precise: tap a note number, a formula reference or a bookmark and you land on the exact spot, not just the chapter’s first page. Footnote numbers at the foot of a page now respond too. In books that keep several chapters in one file, the running head names the chapter on that page. Convert a book again to get these changes.",
-      "Easier on the eyes: small text is larger and clearer, the hard edge at the top of each page is gone, and the PC page is simpler.",
-      "The app is a little smaller. “Scan pages” is a first version: if it misses the edges on some paper or in some light, drag the four corners by hand."
+      "PDF to e-book is rebuilt: columns read in order; formulas, pictures and tables stay in place.",
+      "A small note on the home screen tells you about updates. No pop-ups, easy to close.",
+      "Paperfold looks for updates at most once a day. You can switch this off in Settings.",
+      "“Scan pages” no longer changes the colours of landscapes and portraits.",
+      "All release notes are now short and easy to take in."
     ]
   }
 }
