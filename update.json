@@ -1,33 +1,42 @@
 {
   "schema": 1,
-  "versionCode": 59,
-  "versionName": "1.23.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.23.0-48ccc869.apk",
-  "sha256": "48ccc86922642decfe93b53b2c24596f0ccf93b73316fcde8a93436449fad6e4",
-  "size": 12836796,
+  "versionCode": 60,
+  "versionName": "1.24.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.24.0-846680ed.apk",
+  "sha256": "846680ed707e535b619a1ea75aa34d59c393c89289bf93e05f48ffdf3e38f89c",
+  "size": 10610720,
   "minSdk": 29,
-  "publishedAt": "2026-12-22",
+  "publishedAt": "2026-12-23",
   "notes": {
     "zh": [
-      "EPUB → PDF 现在能解析跨章节的公式引用：\\eqref / \\ref 指向别的章时，会显示那条公式的编号，点一下就跳到那一章。以前只能显示 (???)。",
-      "有跨章引用的书改为按章编号：第三章的公式是 (3.1)、(3.2)，附录 A 是 (A.1)，前言里的公式不带章号。章号取自目录里的章标题，标题没写数字时按目录顺序数。一章分成几个文件时接着往下编，不会重号；作者手写的 \\tag 原样保留。",
-      "修正链接跳错章：好几章用了同名的脚注、锚点或公式标签时，点第二章的脚注会跳到第一章，现在每条链接都留在自己那一章。这对所有 EPUB 都有效，重新转换一次就好。",
-      "没有跨章引用的书，版面和 1.22.0 一样，公式仍是每章各自的 (1)、(2)。14 本样书逐页对比，没有一处不同。",
-      "还做不到：跨章引用只跳到目标章的第一页，不能直接停在那条公式上；同一个标签在别的好几章里都有时，不去猜是哪一个，仍显示 (???)；一个文件里装了好几章时，公式都用其中第一章的章号。"
+      "新功能「拍照成册」：对着纸张拍照，纸间会找到纸的边，自动拉正、去掉阴影，一页一页叠好，最后装订成 PDF。边角可以自己微调，能选彩色、黑白或原图，也能从相册里选照片。全部在手机上完成，不上传。",
+      "新功能「整理 PDF」：把一份或几份 PDF 的页面摊开，长按拖动换顺序，也能旋转、删除，或者合成一份。每一步都能撤销，存成新文件，原文件不会改动。",
+      "从别的应用分享 PDF 到纸间时，先问你想做什么：转成图片、压小体积、排成电子书，还是整理页面。",
+      "作品更好管：可以改名，长按就能多选，能一次发到电脑；删除后可以马上撤销，也不再只保留最近 60 份。",
+      "看转好的图片时，点哪张就打开哪张，双指或双击就能放大看清楚。",
+      "EPUB 转 PDF 更准：点注释编号、公式引用或书签，直接落到那一处，不再只到那一章的第一页；页脚的脚注编号现在也能点。几章放在同一个文件里的书，页眉写当页所在那一章的章名。以前转好的书，重新转换一次就有这些变化。",
+      "看着更舒服：标题字体补齐了缺的字，小字更大更清楚，页面顶部不再有一道硬边，电脑页更简洁。",
+      "安装包比之前小一些。拍照成册是第一版，如果某些纸张或光线下找边不准，可以手动拖动四个角。"
     ],
     "es": [
-      "EPUB → PDF ya resuelve las referencias a fórmulas de otros capítulos: cuando \\eqref o \\ref apunta a otro capítulo, se ve el número de esa fórmula y, al tocarlo, se salta a ese capítulo. Antes solo aparecía (???).",
-      "Los libros con esas referencias se numeran por capítulos: las fórmulas del capítulo 3 son (3.1), (3.2); las del apéndice A, (A.1); las del prólogo van sin número de capítulo. El número sale del título del capítulo en el índice o, si los títulos no llevan número, del orden del índice. Un capítulo repartido en varios archivos sigue contando sin repetir números, y los \\tag escritos a mano se respetan.",
-      "Corregido: enlaces que saltaban a otro capítulo. Si varios capítulos usaban el mismo nombre para una nota, un ancla o una etiqueta de fórmula, la nota del capítulo 2 llevaba a la del capítulo 1; ahora cada enlace se queda en su capítulo. Vale para cualquier EPUB: basta con volver a convertirlo.",
-      "Los libros sin referencias entre capítulos quedan igual que en 1.22.0, con los números (1), (2) propios de cada capítulo. Comparamos 14 libros de muestra página a página y no cambió nada.",
-      "Todavía no: una referencia a otro capítulo lleva a su primera página, no a la fórmula misma; si una etiqueta se repite en varios de los otros capítulos, no se adivina cuál es y sigue saliendo (???); y si un archivo contiene varios capítulos, todas sus fórmulas llevan el número del primero."
+      "Nuevo, «Escanear páginas»: fotografía una hoja y Paperfold encuentra sus bordes, la endereza, le quita la sombra y va apilando las páginas hasta crear un PDF. Puedes ajustar las esquinas, elegir color, blanco y negro u original, y añadir fotos de la galería. Todo ocurre en el teléfono; no se sube nada.",
+      "Nuevo, «Organizar PDF»: extiende las páginas de uno o varios PDF, mantén pulsada una y arrástrala a su sitio, gírala, elimínala o únelo todo en un solo archivo. Cada paso se puede deshacer y se guarda un PDF nuevo; los originales no cambian.",
+      "Al compartir un PDF con Paperfold, primero te pregunta qué quieres hacer: convertirlo en imágenes, reducirlo, hacer un libro digital u organizar sus páginas.",
+      "Tus trabajos, más fáciles de manejar: cámbiales el nombre, mantén pulsado para elegir varios y envíalos juntos al PC. Lo que elimines se puede recuperar al momento, y ya no hay un límite de 60.",
+      "Al ver las imágenes convertidas, toca una para abrir justo esa y amplíala con dos dedos o con un doble toque.",
+      "EPUB → PDF, más preciso: al tocar el número de una nota, la referencia a una fórmula o un marcador, llegas al punto exacto y no solo a la primera página del capítulo; las notas al pie también responden ya. En los libros con varios capítulos en un mismo archivo, el encabezado muestra el capítulo de esa página. Vuelve a convertir el libro para tener estos cambios.",
+      "Más agradable a la vista: letra pequeña más grande y clara, sin borde duro en la parte superior y una página de PC más sencilla.",
+      "La app ocupa algo menos. «Escanear páginas» es una primera versión: si no acierta con los bordes por la hoja o por la luz, arrastra las cuatro esquinas a mano."
     ],
     "en": [
-      "EPUB → PDF now resolves references to formulas in other chapters: when \\eqref or \\ref points at another chapter, you see that formula’s number, and tapping it takes you to that chapter. Until now it only read (???).",
-      "Books with such references are numbered by chapter: formulas in Chapter 3 read (3.1), (3.2), those in Appendix A read (A.1), and those in a preface carry no chapter number. The number comes from the chapter’s title in the contents, or from the order of the contents when the titles have none. A chapter split over several files goes on counting, so no number repeats, and hand-written \\tag numbers stay as they are.",
-      "Fixed: links that jumped to the wrong chapter. When several chapters used the same name for a note, an anchor or a formula label, tapping a note in chapter 2 took you to chapter 1. Every link now stays in its own chapter. This helps any EPUB: just convert it again.",
-      "Books without references between chapters look exactly as in 1.22.0 and keep each chapter’s own (1), (2). We compared 14 sample books page by page and found no difference.",
-      "Not yet: a reference to another chapter takes you to its first page, not to the formula itself; a label that several other chapters share is not guessed at and still reads (???); and when one file holds several chapters, all its formulas carry the first one’s number."
+      "New, “Scan pages”: photograph a sheet and Paperfold finds its edges, straightens it, removes the shadow and stacks the pages until you bind them into a PDF. Adjust the corners yourself, choose colour, black and white or the original, and add photos from your gallery. Everything happens on the phone; nothing is uploaded.",
+      "New, “Arrange PDF”: lay out the pages of one or several PDFs, hold and drag them into order, rotate or delete them, or join everything into one file. Every step can be undone, and the result is a new PDF; the originals stay as they are.",
+      "When you share a PDF to Paperfold, it first asks what you want: turn it into images, make it smaller, make an e-book, or arrange its pages.",
+      "Works are easier to manage: rename them, press and hold to select several, and send them to your PC together. A deletion can be undone right away, and the list no longer stops at 60.",
+      "When you look at converted images, tap one to open exactly that one, then pinch or double-tap to zoom in.",
+      "EPUB → PDF is more precise: tap a note number, a formula reference or a bookmark and you land on the exact spot, not just the chapter’s first page. Footnote numbers at the foot of a page now respond too. In books that keep several chapters in one file, the running head names the chapter on that page. Convert a book again to get these changes.",
+      "Easier on the eyes: small text is larger and clearer, the hard edge at the top of each page is gone, and the PC page is simpler.",
+      "The app is a little smaller. “Scan pages” is a first version: if it misses the edges on some paper or in some light, drag the four corners by hand."
     ]
   }
 }
