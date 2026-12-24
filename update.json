@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "versionCode": 61,
-  "versionName": "1.25.0",
-  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.25.0-d1ede123.apk",
-  "sha256": "d1ede123c572aa5c3aa2285f2e12b452672594c30996ae6bf1e104ad4dbc3fc3",
-  "size": 10835720,
+  "versionCode": 62,
+  "versionName": "1.26.0",
+  "apkUrl": "https://raw.githubusercontent.com/Kiwi9487/paperfold-updates/main/Paperfold-v1.26.0-c14ccd61.apk",
+  "sha256": "c14ccd61db2df674318223fa84f5caca329614051111e7d5d430cdc2de839cfe",
+  "size": 26270681,
   "minSdk": 29,
-  "publishedAt": "2026-12-23",
+  "publishedAt": "2026-12-24",
   "notes": {
     "zh": [
-      "PDF 转电子书重做了：双栏不串行，公式、图和表格留在原位。",
-      "有新版时，首页贴一张小纸条告诉你，不弹窗，随手能关。",
-      "每天最多自动查一次新版，可以在设置里关掉。",
-      "拍照成册不再给风景和人像改颜色。",
-      "所有更新说明都改短了，一眼就能看懂。"
+      "拍照成册会自己按快门，翻开的书自动分成左右两页。",
+      "扫描出来的 PDF 能搜文字，也能一键复制全部文字。",
+      "「整理 PDF」可以取出几页，也能把一份拆成几份。",
+      "首页卡片一样大，动画全部重画，最近用过的工具排在最上面。",
+      "弯曲的书页和阴影处理得更干净，转换和动画也更流畅。"
     ],
     "es": [
-      "PDF a libro, renovado: columnas en orden; fórmulas, imágenes y tablas, en su sitio.",
-      "Una nota en Inicio te avisa de las novedades. Sin ventanas emergentes y fácil de cerrar.",
-      "Paperfold busca actualizaciones como máximo una vez al día. Puedes desactivarlo en Ajustes.",
-      "«Escanear páginas» ya no altera los colores de paisajes y retratos.",
-      "Todas las notas de versión son ahora breves y claras."
+      "«Escanear páginas» dispara sola y separa un libro abierto en dos páginas.",
+      "Busca texto en tus escaneos o cópialo todo con un toque.",
+      "«Organizar PDF» extrae las páginas que elijas o divide un archivo en varios.",
+      "Inicio: tarjetas iguales, animaciones nuevas y tus últimas herramientas arriba.",
+      "Páginas curvas y sombras quedan más limpias; todo se mueve con más fluidez."
     ],
     "en": [
-      "PDF to e-book is rebuilt: columns read in order; formulas, pictures and tables stay in place.",
-      "A small note on the home screen tells you about updates. No pop-ups, easy to close.",
-      "Paperfold looks for updates at most once a day. You can switch this off in Settings.",
-      "“Scan pages” no longer changes the colours of landscapes and portraits.",
-      "All release notes are now short and easy to take in."
+      "“Scan pages” takes the photo by itself and turns an open book into two pages.",
+      "Search the text in your scans, or copy all of it with one tap.",
+      "“Arrange PDF” can take out the pages you pick, or split one file into several.",
+      "Home has equal cards, new animations and your last used tools at the top.",
+      "Curved pages and shadows come out cleaner; conversions and animations run smoother."
     ]
   }
 }
